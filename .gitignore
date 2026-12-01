@@ -1,0 +1,86 @@
+# Immutable local academic inputs (never delete local files)
+/NLP Assignment.pdf
+/Corona_NLP_train.csv
+/Corona_NLP_test.csv
+/data/raw/
+/data/processed/
+
+# Detailed historical machine/user-path evidence stays local, unchanged
+/docs/environment_audit.md
+
+# Environments, Python/notebook/test caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Secrets and machine-local settings; keep safe configuration templates possible
+.env
+.env.*
+!.env.example
+!.env.template
+/secrets/
+/.aws/
+/.ssh/
+/.codex/
+/.agents/
+credentials.json
+client_secret*.json
+token.json
+.vscode/
+.idea/
+*.code-workspace
+
+# Download caches and checkpoint state
+.cache/
+.huggingface/
+hf_cache/
+torch_cache/
+/reports/runs/**/checkpoints/
+/checkpoints/
+/resources/nltk_data/
+
+# Generated weights/tokenizers; allow lightweight JSON metadata/manifests
+/saved_models/**/*.keras
+/saved_models/**/*.h5
+/saved_models/**/*.hdf5
+/saved_models/**/*.safetensors
+/saved_models/**/*.bin
+/saved_models/**/*.pt
+/saved_models/**/*.pth
+/saved_models/**/*.ckpt*
+/saved_models/**/*.pkl
+/saved_models/**/*.pickle
+/saved_models/**/*.npz
+
+# Generated archives/build distributions, not source/docs/config text
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+/dist/
+/build/
+*.egg-info/
+
+# Temporary runtime state and local logs
+/.runtime/
+/tmp/
+/temp/
+/logs/
+*.log
+.DS_Store
+Thumbs.db

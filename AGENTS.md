@@ -1,0 +1,76 @@
+# Project agent rules
+
+Author: AI Engineer : Ibrahem Ashraf Shaldoum
+
+## Objective and authority
+
+Build a reproducible COVID-19 Twitter sentiment system satisfying the original local-only `NLP Assignment.pdf` (intentionally untracked): required LSTM/BiLSTM and BERT/DistilBERT, elected optional Simple RNN, saved artifacts, Streamlit and a clean academic notebook. The original PDF is the academic authority. Read [requirements](docs/assignment_requirements.md) and the [147-entry matrix](docs/requirements_traceability_matrix.md). Preserve existing A-/DEC-/P-/R-/Q-/M0A-IDs and valid evidence; never renumber to conceal changes.
+
+M0-A including closure and DEC-001 through DEC-025 are accepted by the M0-B user instruction as the engineering planning baseline, with compatibility/resource/runtime conditions retained. The M0-C user instruction accepts M0-B and authorizes final baseline audit, local main initialization, the reviewed documentation commit and creation/preservation of the private Ibraheim11/covid19-sentiment-analysis repository. This does not authorize M1 or implementation. This file is an instruction artifact, not evidence that planned code exists.
+
+PDF rendered-page review remains unavailable and mapping entries after page2's heading are unrecovered. The exact collapse is explicit project instruction: Extremely Negative/Negative -> Negative; Neutral -> Neutral; Positive/Extremely Positive -> Positive. Do not invent academic source content or claim rendered verification.
+
+## Accepted engineering planning baseline
+
+- DEC-001: covid19-sentiment-analysis identity.
+- DEC-002: initial local Python 3.11.18, subject to actual M1 compatibility.
+- DEC-003: implement the academically optional Simple RNN.
+- DEC-004: choose BiLSTM for the required recurrent model.
+- DEC-005: choose distilbert-base-uncased.
+- DEC-006: TensorFlow/Keras recurrent stack; PyTorch/Hugging Face transformer stack.
+- DEC-007: Negative/Neutral/Positive, canonical label IDs0/1/2.
+- DEC-008: target stratified80/10/10 common development split with equivalence isolation; report actual achieved ratios.
+- DEC-009: seed 42; record nondeterminism limits.
+- DEC-010: validation macro F1 primary selection; final test comparison after freeze.
+- DEC-011: accuracy, macro precision/recall/F1, weighted F1, per-class scores/support and matrices.
+- DEC-012: preserve full external test; never tune using test labels/metrics.
+- DEC-013: deterministic duplicate/contamination policy.
+- DEC-014: Keras tokenizer fit only on training IDs.
+- DEC-015: Colab GPU preferred, Kaggle fallback; actual allocation/data-use permission unverified.
+- DEC-016: local CPU Streamlit serving.
+- DEC-017: seeds/dependencies/dataset/split/config/model provenance.
+- DEC-018: Git/GitHub version control only under later authorized actions.
+- DEC-019: optional CPU Docker; daemon support not assumed.
+- DEC-020: Pytest unit/integration and appropriate later artifact/E2E checks.
+- DEC-021: CPU GitHub Actions, no full training/unnecessary model downloads.
+- DEC-022: verified large-artifact archive/release; no large-weight Git commit without explicit approval.
+- DEC-023: modular Python with clean fully executed academic notebook.
+- DEC-024: minimize public raw tweets/private paths/credentials/secrets.
+- DEC-025: no TF-IDF for these models or serving paths.
+
+Full qualifications and ownership: [decisions](docs/preliminary_decisions.md), [roadmap](docs/implementation_roadmap.md). M0-B starting dimensions/settings are designs pending their specified verification; exact package pins are an M1 gate, not assumed compatibility.
+
+## Repository and source integrity
+
+Use the [file inventory](docs/repository_structure.md) and [architecture contracts](docs/system_architecture.md). Keep lightweight imports; shared modules own preprocessing/training/inference, scripts/notebook orchestrate. No unnecessary services/database/broker/orchestration. Write professional UTF-8 documentation and valid relative links.
+
+Preserve original root files unchanged:
+- NLP Assignment.pdf:71562 bytes, SHA-256 e2b081c7c0098637d687f35a7878936b34bf81e15819bc27829334258fc2c1d0.
+- Corona_NLP_train.csv:10500262 bytes, SHA-256 684ff5f7382c7de2a3beb06fdc8d15520ab982f08b8124254b0c62586d146915.
+- Corona_NLP_test.csv:1002494 bytes, SHA-256 73ae36853128f9013c1c44b219ffe61aa7c6b8bc643b1566f97564a454a42dd2.
+
+Verify hashes before/after source-related milestone work. Unexpected mismatch -> stop and report FAIL. Do not modify/move/rename/delete/overwrite originals. M2 may make byte-identical data/raw copies only within its authorization, retaining roots and refusing conflicting overwrites. Quote literal Windows paths; workspace contains an ampersand. Raw/processed datasets, large weights/checkpoints, credentials, venvs/caches and private logs stay out of public Git by default.
+
+## Data/leakage rules
+
+Read CSVs with ISO-8859-1 and strict multiline-aware parsing. Select/rename Text and Label before missing removal; Location-only missingness is not a model-row exclusion. Map declared classes; remove development Irrelevant if present, reject unknown labels. Preserve raw transformer text separately from recurrent cleaned text. Use SHA-256 canonical IDs/fingerprints, never randomized hash().
+
+Apply whole-group conflict quarantine, input-only external overlap exclusion, then agreeing-group minimum-original-ordinal collapse, with disjoint primary reasons and lineage. Whitespace-stage41143 is simulation only; M3 may change eligibility. During M3 audit empty cleaned text, preprocessing collisions and practical near duplicates, freeze common group-isolated manifests and report actual class/split changes. No model may resplit/refit on held-out data. External original set remains complete, with explicit prediction statuses; no silent dropped rows or fabricated fallback labels.
+
+Training fits parameters; validation selects checkpoints/hyperparameters; internal/external tests evaluate frozen models separately. Freeze all three models/configs before final test evaluation and never retune on final outcomes. Fixed preprocessing/resource checks may inspect external inputs only for approved contamination/integrity checks; training/selection interfaces receive no external labels. See [data contracts](docs/data_pipeline_design.md) and [evaluation](docs/evaluation_protocol.md).
+
+## Models, artifacts and runtime
+
+Recurrent final runs must satisfy actual 5-10completed epochs, batch 32/64, Adam/sparse categorical crossentropy and three-softmax; early stopping cannot bypass minimum 5. Separate selected_epoch from completed_epochs. HF maximum length 128 and Auto classes/num_labels=3 are mandatory; recommended hyperparameters remain recommended. Final fitting uses the full eligible training partition, not smoke subsets.
+
+Exact framework/API/NumPy/resource/serialization compatibility must pass M1 and actual external-runtime/local-CPU checks. Do not assume advertised driver CUDA11.6 is an installed Toolkit or working framework runtime. No local GPU/WSL readiness claim. Historical host is i5-10300H4/8cores,7.80 GiB RAM with about0.97 GiB previously free, GTX 1650/4 GiB. Recheck before installation/runtime tests; no performance guarantee.
+
+Use only trusted project-generated artifacts with pinned provenance/file hashes; arbitrary pickle/model loads are prohibited. Prefer safe transformer weights, local-only loading and actual CPU save/load equivalence. App inference does no training, network/model/resource download or vocabulary fitting. Plan one selected CPU worker with bounded memory/concurrency, not all three resident models. Validate input and finite fixed-order probabilities; confidence is a model estimate.
+
+## Tests, evidence and approvals
+
+Follow [test levels](docs/test_strategy.md) and [milestone gates](docs/milestone_acceptance_criteria.md). Unit/synthetic/smoke evidence never substitutes for full training, actual-model artifact/E2E tests or academic final metrics. Record actual commands, outcomes, failures and unavailable prerequisites. No fabricated training histories, scores, screenshots, compatibility or GPU evidence. Final notebook is fully executed in declared train/artifact mode; loaded results name their actual run/provenance.
+
+Execute only the explicitly authorized milestone. Current M0-C permits README.md, docs/m0_baseline_acceptance_report.md, .gitignore and necessary acceptance/rule consistency updates, followed by the specifically authorized Git/GitHub baseline actions. Do not install, create environments, generate processed data/splits, fit tokenizers, download/instantiate pretrained models, train, create app/notebook/CI/Docker code, modify system settings, create an M1 branch or begin M1. Keep docs/environment_audit.md local and ignored without redacting its historical machine-path evidence; no tracked Markdown link may require that ignored document or ignored source files to render.
+
+Stop after each authorized milestone and await explicit next-milestone approval. M0-C Git mutations are limited to the reviewed initial main documentation baseline, the authorized private repository and its verified push/upstream; no amendment, reset, force-push, history rewrite or unrelated branch. Later Git actions require their task's explicit authorization; **no merge without explicit human approval**. Do not publish/upload data, models or releases merely because packaging is ready; check destination/data-use permission and action authorization. Routine reversible work already inside an authorized milestone should proceed without repeated permission requests.
