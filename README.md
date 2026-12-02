@@ -4,7 +4,7 @@ Author: **AI Engineer : Ibrahem Ashraf Shaldoum**
 
 An academic NLP project to compare Simple RNN, Bidirectional LSTM and DistilBERT on COVID-19 Twitter sentiment, then serve saved models through a Streamlit application.
 
-**Status: M0 accepted; M1 foundation and local CPU compatibility verified on `feature/m1-project-foundation`.** The foundation provides strict configuration, project-relative paths, label constants, canonical hashing, explicit seeding/logging and read-only source verification. No sentiment training, preprocessing pipeline, final splits, academic notebook, app or final metrics are implemented. See the [M1 acceptance evidence](docs/m1_acceptance_report.md) for actual compatibility results and limitations. The repository remains private.
+**Status: M1 accepted and merged; M2 data engineering and EDA verified on `feature/m2-data-eda`.** Strict CSV/schema loading, label simplification, deterministic identities, whitespace duplicate/contamination handling, aggregate EDA and an executed privacy-redacted notebook are implemented. No full NLP cleaning, final splits, tokenizer fitting, pretrained downloads, sentiment training or app is implemented. The repository remains private; see the [M2 acceptance report](docs/m2_acceptance_report.md).
 
 ## Assignment and classes
 
@@ -42,7 +42,7 @@ These files are not included in Git or the remote baseline. Preserve original by
 | Corona_NLP_train.csv | 10,500,262 | `684ff5f7382c7de2a3beb06fdc8d15520ab982f08b8124254b0c62586d146915` |
 | Corona_NLP_test.csv | 1,002,494 | `73ae36853128f9013c1c44b219ffe61aa7c6b8bc643b1566f97564a454a42dd2` |
 
-The verified **41,143** whitespace-stage result is an in-memory simulation after 13 duplicate excess exclusions and one external-overlap development exclusion. It is not a final processed dataset. M3 cleaning/collision checks can change eligibility and class counts.
+The M0 whitespace simulation is now independently reproduced by the actual M2 pipeline: **41,143** eligible representatives after 13 duplicate excess exclusions and one external overlap exclusion. This generated whitespace-stage dataset is provisional; M3 cleaning/collision checks can change eligibility and class counts.
 
 ## Windows CPU installation and verification
 
@@ -68,7 +68,24 @@ Run setup once with network access. The only provisioned NLTK packages are `stop
 
 `configs/base.json` contains relative paths, canonical labels, schema, seed and input bounds. Imports do not create directories, import frameworks or download resources. Call `initialize_run(config, framework='tensorflow')` or `framework='torch'` explicitly in the selected process; set `PYTHONHASHSEED=42` **before** launching Python. Numerical parity across platforms/framework versions is not guaranteed.
 
-The approved directory layout exists locally, including empty future output directories. Empty directories are not Git artifacts. Dataset discovery uses one explicit root/raw location and verifies bytes, with no automatic copy or fallback. Originals remain at root; `data/raw` and `data/processed` are empty in M1.
+The approved directory layout exists locally, including empty future output directories. Empty directories are not Git artifacts. Dataset discovery uses one explicit root/raw location and verifies bytes, with no automatic copy or fallback. Originals remain at root; M2 uses verified root sources and writes provisional views only under ignored `data/processed`. No duplicate raw copies are needed.
+
+## M2 data audit and notebook
+
+Reuse the existing environment and permission-appropriate root sources:
+
+```powershell
+& '.\.venv\Scripts\python.exe' -m scripts.audit_data
+& '.\.venv\Scripts\python.exe' -m scripts.execute_m2_notebook
+& '.\.venv\Scripts\python.exe' -m pytest -m 'not compatibility' -q
+& '.\.venv\Scripts\python.exe' -m scripts.check_project --sources
+```
+
+The pipeline verifies strict ISO-8859-1 CSV field content against pandas, selects Text/Label before missing removal, preserves raw text, quarantines whole conflicting groups, excludes external-input overlap and collapses agreeing groups to their minimum original ordinal. The external input interface has no labels. The actual development count is 41,157 -> 41,143; class counts are Negative 15,391 / Neutral 7,710 / Positive 18,042. All 3,798 external inputs are retained, without external class-driven decisions.
+
+[Executed notebook](notebooks/sentiment_analysis.ipynb): all five implemented code cells execute with the project interpreter; source previews are explicitly redacted. It covers loading, head/shape/info, selection/labels, EDA and all three Part 1 questions. This partial M2 notebook is not the final M9 academic submission. Its user-requested filename supersedes the historical planned filename; only one academic notebook is created.
+
+[Aggregate statistics](reports/manifests/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e/aggregate_statistics.json), [dataset manifest](reports/manifests/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e/dataset_manifest.json) and [five 220-dpi figures](reports/figures/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e) are tracked. Raw/eligible texts, external inputs, exclusions, identity payloads and full group lineage stay under ignored `data/processed/<dataset_id>`. Repeated identical inputs produce identical data, aggregate and figure hashes. The manifest records digests rather than sample-level private payloads. NLTK/full NLP processing, cleaned collisions, practical near duplicates and final common split manifests remain M3 work.
 
 ## Documentation navigation
 
@@ -91,7 +108,7 @@ Detailed `docs/environment_audit.md` stays local and ignored because it contains
 | M0-B | Accepted architecture, contracts, traceability and implementation plan |
 | M0-C | Accepted documentation baseline preserved on main |
 | M1 | Foundation and actual dependency/runtime compatibility |
-| M2 | Source validation, data engineering and EDA |
+| M2 | Verified source validation, whitespace eligibility, aggregate EDA and executed Part 1 notebook |
 | M3 | Fixed NLP preprocessing, final eligibility, shared splits and train-only tokenization |
 | M4 / M5 / M6 | Genuine full RNN / BiLSTM / DistilBERT training and CPU artifact acceptance |
 | M7 | Freeze all models, evaluate internal/external tests separately and compare |
@@ -112,4 +129,4 @@ Ignore raw/processed data, assignment PDF, credentials/local settings, model wei
 
 Future large models belong in a trusted, checksum-verified permission-appropriate archive/release rather than direct Git commits. Raw data or model publication requires the appropriate rights and explicit action authorization. Pickles must be trusted project-generated artifacts; never load arbitrary uploaded bundles. Final submission must remain runnable with separately supplied verified weights and honest run provenance.
 
-**Stop after M1. Merge and M2 require explicit human approval.**
+**Stop after M2. Its PR merge and M3 require explicit human approval.**
