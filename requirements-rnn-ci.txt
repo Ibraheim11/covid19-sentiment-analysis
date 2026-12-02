@@ -1,0 +1,5 @@
+# Synthetic CPU RNN tests only. Full training/private data are never used in CI.
+-r requirements-ci.txt
+tensorflow==2.20.0
+keras==3.15.1
+psutil==7.2.2
