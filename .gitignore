@@ -50,6 +50,7 @@ token.json
 hf_cache/
 torch_cache/
 /reports/runs/**/checkpoints/
+/reports/runs/**/*.keras
 /checkpoints/
 /resources/nltk_data/
 

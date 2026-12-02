@@ -4,7 +4,7 @@ Author: **AI Engineer : Ibrahem Ashraf Shaldoum**
 
 An academic NLP project to compare Simple RNN, Bidirectional LSTM and DistilBERT on COVID-19 Twitter sentiment, then serve saved models through a Streamlit application.
 
-**Status: M2 accepted and merged; M3 preprocessing, splitting and train-only encoding implemented on `feature/m3-nlp-preprocessing`.** The offline cleaner, common eligibility/splits, trusted shared artifacts and executed privacy-redacted notebook Parts 1–4 are available. No sentiment model or app is trained/implemented. The repository remains private; see the [M3 acceptance report](docs/m3_acceptance_report.md) and historical [M2 report](docs/m2_acceptance_report.md).
+**Status: M3 accepted and merged; M4 Simple RNN fully trained and CPU-verified on `feature/m4-simple-rnn`.** The RNN completed five epochs on all frozen training rows and selected epoch 1 by validation macro F1 (0.7454; validation accuracy 0.7748). Notebook Parts 1–5 are executed. BiLSTM, DistilBERT, final test evaluation and the app remain later milestones. The repository remains private; see the [M4 acceptance report](docs/m4_acceptance_report.md) and historical [M3 report](docs/m3_acceptance_report.md).
 
 ## Assignment and classes
 
@@ -16,9 +16,9 @@ Classes and label IDs: **Negative=0, Neutral=1, Positive=2**. Extremely Negative
 
 A single modular Python project will share source validation, stable identities, leakage controls, partition manifests, metric logic and artifact contracts. Recurrent models use a common negation-preserving cleaning pipeline and a training-only Keras tokenizer. DistilBERT uses preserved original text and its own tokenizer. Training scripts and the academic notebook will orchestrate shared modules rather than duplicate them.
 
-| Model | Starting design, not trained |
+| Model | Architecture and status |
 |---|---|
-| Simple RNN | Embedding 128 -> SimpleRNN 64 -> Dense 64 -> Dropout -> three-class softmax |
+| Simple RNN | Embedding 128 -> SimpleRNN 64 -> Dense 64 -> Dropout -> three-class softmax; M4 trained/CPU verified |
 | BiLSTM | Embedding 128 -> BiLSTM 64 per direction -> Dropout -> Dense 64 -> Dropout -> three-class softmax |
 | DistilBERT | distilbert-base-uncased, AutoTokenizer/AutoModelForSequenceClassification, three labels, maximum token length 128 |
 
@@ -101,6 +101,22 @@ The [final M3 manifest](reports/manifests/8cedeef950f6321e6af476df49746cb979ffa9
 
 The notebook executes Parts 1–4 using synthetic preprocessing examples and aggregate real-data evidence. The bounded character 5-gram near-duplicate audit is audit-only; comparison limits and index saturation leave residual approximate/semantic overlap risk. Future DistilBERT uses unchanged raw text and the common sample IDs/splits, with max_length=128. No TF-IDF, sentiment training or transformer download occurs in M3.
 
+## M4 RNN training and verified artifacts
+
+The [M4 report](docs/m4_acceptance_report.md), [acceptance record](reports/manifests/m4/acceptance.json), [real history](reports/runs/rnn-m4-cpu-seed42/history.json) and [saved artifact manifest](saved_models/artifact_manifest.json) record the genuine CPU run. After resource/smoke evidence, the user authorized local CPU full training. Five epochs used all 32,687 training and 4,086 validation rows; each epoch retained the partial final batch. Epoch 1 was selected by full-validation macro F1. Neither test partition was evaluated. Rising validation loss is recorded without retuning.
+
+`saved_models/rnn_model.keras` and resumable checkpoints are local and ignored. A clone contains verified metadata/history/curves, not model weights. Obtain the trusted project-generated RNN payload through a separately approved private transfer, verify its expected SHA-256 from the manifest, and place it under `saved_models`; no download is automatic. Shared M3 artifacts must match their unchanged hashes. No weights or datasets were uploaded during M4.
+
+```powershell
+& '.\.venv\Scripts\python.exe' -m scripts.train_rnn integrity
+& '.\.venv\Scripts\python.exe' -m scripts.train_rnn prepare
+& '.\.venv\Scripts\python.exe' -m scripts.train_rnn preflight
+& '.\.venv\Scripts\python.exe' -m scripts.train_rnn smoke --run-dir '.runtime/m4-smoke-new'
+& '.\.venv\Scripts\python.exe' -m scripts.execute_m4_notebook
+```
+
+The executed notebook uses verified loaded artifacts and does not retrain. Full fitting and resume commands, runtime authorization boundaries and trusted CPU acceptance are in the M4 report. `requirements-rnn-ci.txt` adds a dedicated TensorFlow CPU synthetic job; the lightweight job remains framework-free. Neither CI job fits private data or performs full sentiment training.
+
 ## Documentation navigation
 
 - [Agent and milestone rules](AGENTS.md)
@@ -143,4 +159,4 @@ Ignore raw/processed data, assignment PDF, credentials/local settings, model wei
 
 Future large models belong in a trusted, checksum-verified permission-appropriate archive/release rather than direct Git commits. Raw data or model publication requires the appropriate rights and explicit action authorization. Pickles must be trusted project-generated artifacts; never load arbitrary uploaded bundles. Final submission must remain runnable with separately supplied verified weights and honest run provenance.
 
-**Stop after M3. Do not merge its PR or start M4 without explicit human approval.**
+**Stop after M4. Do not merge its PR or start M5 without explicit human approval.**

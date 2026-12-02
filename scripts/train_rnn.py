@@ -65,14 +65,26 @@ def accept_full_run(root,run_dir,trusted_manifest_sha256):
         raise ValueError('Previously exported model exists; preserve it before explicit replacement')
     if not target.exists():
         shutil.copyfile(run_dir/'rnn_model.keras',target)
-    accepted=dict(metadata,local_cpu_acceptance=True,label_order=['Negative','Neutral','Positive'],
-                  dataset_id=DATASET_ID,split_sha256=config['training_provenance']['split_sha256'])
-    atomic_json(root/'saved_models/model_metadata.json',dict(schema_version=1,models={'rnn':accepted}))
-    files={name:dict(role='shared' if name in shared else 'rnn',bytes=(root/'saved_models'/name).stat().st_size,
-                    sha256=sha256(root/'saved_models'/name)) for name in [*shared,'rnn_model.keras','model_metadata.json']}
-    atomic_json(root/'saved_models/artifact_manifest.json',dict(schema_version=1,model_ids=['rnn'],
+    from src.contracts import canonical_digest
+    bundle_id=canonical_digest(dict(model_sha256=metadata['model_sha256'],config_sha256=metadata['config_sha256'],shared=shared))
+    accepted=dict(metadata,status='accepted',local_cpu_acceptance=True,label_order=['Negative','Neutral','Positive'],
+                  dataset_id=DATASET_ID,split_sha256=config['training_provenance']['split_sha256'],
+                  run_id=run_dir.name,model_kind='simple_rnn',source_version=config['source_git_commit'],
+                  seed=config['seed'],dependencies=config['dependencies'],configuration=config,
+                  hardware=json.loads((run_dir/'hardware.json').read_text()),
+                  input_shape=[None,28],output_shape=[None,3],calibration_status='uncalibrated_model_estimate',
+                  resource_sha256=config['training_provenance']['sequence']['resource_sha256'])
+    atomic_json(root/'saved_models/model_metadata.json',dict(schema_version=1,bundle_id=bundle_id,models={'rnn':accepted}))
+    for source,target_name in [('history.json','rnn_history.json'),('validation_metrics.json','rnn_validation_metrics.json')]:
+        shutil.copyfile(run_dir/source,root/'saved_models'/target_name)
+    files=[dict(relative_path=name,role='shared' if name in shared else 'rnn',model_id=None if name in shared else 'rnn',
+                required=True,bytes=(root/'saved_models'/name).stat().st_size,sha256=sha256(root/'saved_models'/name))
+           for name in [*shared,'rnn_model.keras','model_metadata.json','rnn_history.json','rnn_validation_metrics.json']]
+    atomic_json(root/'saved_models/artifact_manifest.json',dict(schema_version=1,bundle_id=bundle_id,model_ids=['rnn'],
                 complete=True,scope='M4_rnn_only',freeze_digest=None,dataset_id=DATASET_ID,
-                label_order=['Negative','Neutral','Positive'],files=files))
+                split_sha256=config['training_provenance']['split_sha256'],producer_run_ids=[run_dir.name],
+                label_order=['Negative','Neutral','Positive'],files=files,
+                dependency_resource_metadata_refs=['model_metadata.json','sequence_config.json']))
     return accepted
 
 
