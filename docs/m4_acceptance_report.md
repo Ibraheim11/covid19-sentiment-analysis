@@ -2,7 +2,7 @@
 
 Author: AI Engineer : Ibrahem Ashraf Shaldoum
 
-Date: 2026-12-02 (Africa/Cairo). Local M4 gates: **PASS**. Remote PR/CI evidence is supplied at delivery.
+Date: 2026-12-02 (Africa/Cairo). Local M4 gates: **PASS**. [PR #4](https://github.com/Ibraheim11/covid19-sentiment-analysis/pull/4) targets main and must remain unmerged. Exact-head remote CI evidence is supplied at delivery and in the [CPU workflow runs](https://github.com/Ibraheim11/covid19-sentiment-analysis/actions/workflows/ci.yml); manual dispatch is accepted when PR registration is unavailable.
 
 ## M3 integration and authorized route
 
