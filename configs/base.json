@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "labels": ["Negative", "Neutral", "Positive"],
+  "max_input_characters": 10000,
+  "max_input_bytes": 40000,
+  "paths": {
+    "raw_data": "data/raw",
+    "processed_data": "data/processed",
+    "nltk_data": "resources/nltk_data",
+    "saved_models": "saved_models",
+    "reports": "reports",
+    "runtime": ".runtime"
+  }
+}

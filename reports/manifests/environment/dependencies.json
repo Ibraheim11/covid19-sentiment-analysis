@@ -1,0 +1,1213 @@
+{
+  "ci_packages": [
+    "colorama",
+    "iniconfig",
+    "numpy",
+    "packaging",
+    "pluggy",
+    "pygments",
+    "pytest"
+  ],
+  "distributions": {
+    "absl-py": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8",
+      "version": "2.5.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/b3/7d/01e62f59e4166af1be6238d9f2b7f3453630c51b8044b412d05b5606532a/absl_py-2.5.1-py3-none-any.whl"
+    },
+    "accelerate": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "180885b6d7b05a19dc2dd6f722c5ce930f615e81e9e5f79d3ca910ddb9e6859e",
+      "version": "1.16.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/29/8e/d77aa769cf76472ede10e73e5c27ed22587ff12091fdd7408bc390f41af7/accelerate-1.16.0-py3-none-any.whl"
+    },
+    "aiohappyeyeballs": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "9243213661e29250eb41368e5daa826fc017156c3b8a11440826b2e3ed376472",
+      "version": "2.7.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl"
+    },
+    "aiohttp": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "6f275c11d1aa6d4c458e05a68be084efe3c55a113d99e3f46a318098e52948fc",
+      "version": "3.14.5",
+      "wheel_url": "https://files.pythonhosted.org/packages/0f/15/52b5e65f02b33686ae49f1518548ae4f5a7adaf31d9d3c54fa12a143137b/aiohttp-3.14.5-cp311-cp311-win_amd64.whl"
+    },
+    "aiosignal": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "053243f8b92b990551949e63930a839ff0cf0b0ebbe0597b0f3fb19e1a0fe82e",
+      "version": "1.4.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/fb/76/641ae371508676492379f16e2fa48f4e2c11741bd63c48be4b12a6b09cba/aiosignal-1.4.0-py3-none-any.whl"
+    },
+    "altair": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7defb6ca730676dfc99a299768e2769f51585fcb3dc960ea71aacc368929d65e",
+      "version": "6.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/ca/b9/10a8bb13a0462e0bc4e02c0b7b8237dc24ab590f5bb4be94bec5e8f1d532/altair-6.3.0-py3-none-any.whl"
+    },
+    "anyascii": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "f5ab5e53c8781a36b5a40e1296a0eeda2f48c649ef10c3921c1381b1d00dee7a",
+      "version": "0.3.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/c2/76/783b75a21ce3563b8709050de030ae253853b147bd52e141edc1025aa268/anyascii-0.3.3-py3-none-any.whl"
+    },
+    "anyio": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "version": "4.16.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl"
+    },
+    "argon2-cffi": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "fdc8b074db390fccb6eb4a3604ae7231f219aa669a2652e0f20e16ba513d5741",
+      "version": "25.1.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/4f/d3/a8b22fa575b297cd6e3e3b0155c7e25db170edf1c74783d6a31a2490b8d9/argon2_cffi-25.1.0-py3-none-any.whl"
+    },
+    "argon2-cffi-bindings": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d2d4ae065e7cce4b286d3eb7c59128bfd11f8e407863b88629e9d391b864a3df",
+      "version": "26.2.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/d8/20/9c2ba6433cb58297b1bc8b14bfb5a703c8dccdee16c99c76ddfb66082aa4/argon2_cffi_bindings-26.2.0-cp310-abi3-win_amd64.whl"
+    },
+    "arrow": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "749f0769958ebdc79c173ff0b0670d59051a535fa26e8eba02953dc19eb43205",
+      "version": "1.4.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/ed/c9/d7977eaacb9df673210491da99e6a247e93df98c715fc43fd136ce1d3d33/arrow-1.4.0-py3-none-any.whl"
+    },
+    "asttokens": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933",
+      "version": "3.0.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/d4/2b/04b8a15f3a1c77bc79ddf5c73875327f34b4fa75982df2b76e45e402d364/asttokens-3.0.2-py3-none-any.whl"
+    },
+    "astunparse": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8",
+      "version": "1.6.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/2b/03/13dde6512ad7b4557eb792fbcf0c653af6076b81e5941d36ec61f7ce6028/astunparse-1.6.3-py2.py3-none-any.whl"
+    },
+    "async-lru": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "1b46a96419ef91fe11431d58db98d792c9b4250001427191a40faf1031934212",
+      "version": "2.4.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/ec/0b/6a817103fb78faca4970c686a61065047da7226aba0d7cae6d4299b20c59/async_lru-2.4.0-py3-none-any.whl"
+    },
+    "attrs": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+      "version": "26.1.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl"
+    },
+    "babel": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "6d49734aed1d595b2c065d012174df8c83964692f26fc461702281634dd7555b",
+      "version": "2.19.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/71/3b/ddf4b07be846bfa361683729b5948c9c61a87fbdf09e69540d8e586bb7c5/babel-2.19.0-py3-none-any.whl"
+    },
+    "beautifulsoup4": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9",
+      "version": "4.15.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl"
+    },
+    "bleach": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4b6b6a54fff2e69a3dde9d21cc6301220bee3c3cb792187d11403fd795031081",
+      "version": "6.4.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/58/9d/40b6267367182187139a4000b82a3b287d84d745bccd808e75d916920e9d/bleach-6.4.0-py3-none-any.whl"
+    },
+    "certifi": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "version": "2026.11.20",
+      "wheel_url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl"
+    },
+    "cffi": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "42f6930c31dc7f50732c9ae793c2786c7b6b044195967bbdde40bb9be81c4cc0",
+      "version": "2.1.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/73/c0/77ba02423c2f7d7091143c45cd49e0e6575c4c1967394bb542bd923a9b74/cffi-2.1.1-cp311-cp311-win_amd64.whl"
+    },
+    "charset-normalizer": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "cd5422fd4f8a7859846c9289e310dd95c0d1890c31819667942753e510f88f69",
+      "version": "3.5.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/50/92/529dd4a3af41874d0cac3c495ec9622c1457cbe7b8276fa8b767235ab8d2/charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl"
+    },
+    "click": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+      "version": "8.5.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl"
+    },
+    "cloudpickle": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+      "version": "3.1.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl"
+    },
+    "colorama": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "version": "0.4.6",
+      "wheel_url": "https://download.pytorch.org/whl/colorama-0.4.6-py2.py3-none-any.whl"
+    },
+    "comm": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c615d91d75f7f04f095b30d1c1711babd43bdc6419c1be9886a85f2f4e489417",
+      "version": "0.2.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/60/97/891a0971e1e4a8c5d2b20bbe0e524dc04548d2307fee33cdeba148fd4fc7/comm-0.2.3-py3-none-any.whl"
+    },
+    "contourpy": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "3519428f6be58431c56581f1694ba8e50626f2dd550af225f82fb5f5814d2a42",
+      "version": "1.3.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/98/4b/9bd370b004b5c9d8045c6c33cf65bae018b27aca550a3f657cdc99acdbd8/contourpy-1.3.3-cp311-cp311-win_amd64.whl"
+    },
+    "contractions": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "398cee3b69c37307a50dce4930d961a0f42b48fdae9562df73bed5683008d3bc",
+      "version": "0.1.73",
+      "wheel_url": "https://files.pythonhosted.org/packages/bb/e4/725241b788963b460ce0118bfd5c505dd3d1bdd020ee740f9f39044ed4a7/contractions-0.1.73-py2.py3-none-any.whl"
+    },
+    "cycler": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "version": "0.12.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl"
+    },
+    "datasets": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "9fbf73688f8c18f7529b4fe592abd04015f81d1e58001e4bac73ffb2b39d7cc4",
+      "version": "5.0.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/44/0b/98fc6eb83333508ca5f44c52b3e287ea8137a0ad582714e2cbc67a02154b/datasets-5.0.1-py3-none-any.whl"
+    },
+    "debugpy": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "1e76339d5510bc17e9181dba9577508afcb21aad5728f1a55ef74d7d97d255f3",
+      "version": "1.8.22",
+      "wheel_url": "https://files.pythonhosted.org/packages/32/1a/c086b883a4561017bfdd83c1bc70bf2b05ab6540ff767dedf207cadab938/debugpy-1.8.22-cp311-cp311-win_amd64.whl"
+    },
+    "defusedxml": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61",
+      "version": "0.7.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl"
+    },
+    "dill": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d",
+      "version": "0.4.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl"
+    },
+    "emoji": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c4230d80640def9071599ff56b1b5950fe13a2a94c0da98c5deab12431b24330",
+      "version": "2.16.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/fd/8a/75e3177f374877b19dd3112820b071836ad1100f9f58424630b4783519bc/emoji-2.16.0-py3-none-any.whl"
+    },
+    "executing": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "736e859c9f8701f11fcf516856f26f562e04776387824b43a35a1dfe21c84122",
+      "version": "2.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/4d/dd/8bc67e7d5ffc1d88aa5af511189dfb76dc4e1e5b808fab186146ef2663e5/executing-2.3.0-py3-none-any.whl"
+    },
+    "fastjsonschema": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "f670b443830b75aca3f00b75949efa20f4b2a80302ec7a21505c28dd54cffd43",
+      "version": "2.22.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/d7/0d/6caab33488dc9d26440c24221fa610c7c8b83c30715ab45d31f0e004308e/fastjsonschema-2.22.3-py3-none-any.whl"
+    },
+    "filelock": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b",
+      "version": "4.3.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/d7/4f/6429bb372197194e65bb33885cd112c7008c2b9cf7496285874aa274e506/filelock-4.3.2-py3-none-any.whl"
+    },
+    "flatbuffers": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+      "version": "25.12.19",
+      "wheel_url": "https://files.pythonhosted.org/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl"
+    },
+    "fonttools": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "0bac72578753c83e902f44be7c881b8b415569da7ce815a192603729ef30eba8",
+      "version": "4.69.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/b4/cc/75327e90a05b203871a602f014cd0bcdebda1636cbbc1f5fe2e0879e7377/fonttools-4.69.1-cp311-cp311-win_amd64.whl"
+    },
+    "fqdn": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "6c793c312ccfa29981e1135b3ef5e1277ebe639731a6b0f7350d90e96e63f0b4",
+      "version": "1.6.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/15/d5/a8f9149b97cced9e1f4bff92ff0b6206120e2c853ae774d7020d6ecd8fa8/fqdn-1.6.0-py3-none-any.whl"
+    },
+    "frozenlist": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "ac913f8403b36a2c8610bbfd25b8013488533e71e62b4b4adce9c86c8cea905b",
+      "version": "1.8.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/0a/f5/603d0d6a02cfd4c8f2a095a54672b3cf967ad688a60fb9faf04fc4887f65/frozenlist-1.8.0-cp311-cp311-win_amd64.whl"
+    },
+    "fsspec": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "02e0b71817df9b2169dc30a16832045764def1191b43dcff5bb85bdee212d2a1",
+      "version": "2026.6.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/e5/22/4222d7ddf3da30f363edaa98e329c2bce6c65497c9cb2810931c8b2c0fbc/fsspec-2026.6.0-py3-none-any.whl"
+    },
+    "gast": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "99cbf1365633a74099f69c59bd650476b96baa5ef196fec88032b00b31ba36f7",
+      "version": "0.7.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/1d/33/f1c6a276de27b7d7339a34749cc33fa87f077f921969c47185d34a887ae2/gast-0.7.0-py3-none-any.whl"
+    },
+    "google-pasta": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "b32482794a366b5366a32c92a9a9201b107821889935a02b3e51f6b432ea84ed",
+      "version": "0.2.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/a3/de/c648ef6835192e6e2cc03f40b19eeda4382c49b5bafb43d88b931c4c74ac/google_pasta-0.2.0-py3-none-any.whl"
+    },
+    "grpcio": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "542d4c139283b6789041d49017560e7f912f89c0d065f44925a810b4287ea6ac",
+      "version": "1.86.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/9a/2d/61c9046e5450205c187de5c97f77feba44f44d1b2dd179e632618a599c73/grpcio-1.86.0-cp311-cp311-win_amd64.whl"
+    },
+    "h11": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "version": "0.16.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl"
+    },
+    "h5py": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "17d1f1630f92ad74494a9a7392ab25982ce2b469fc62da6074c0ce48366a2999",
+      "version": "3.16.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/f7/20/e6c0ff62ca2ad1a396a34f4380bafccaaf8791ff8fccf3d995a1fc12d417/h5py-3.16.0-cp311-cp311-win_amd64.whl"
+    },
+    "httpcore": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "version": "1.0.9",
+      "wheel_url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl"
+    },
+    "httpx": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1",
+      "version": "0.29.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl"
+    },
+    "huggingface-hub": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270",
+      "version": "0.36.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/a8/af/48ac8483240de756d2438c380746e7130d1c6f75802ef22f3c6d49982787/huggingface_hub-0.36.2-py3-none-any.whl"
+    },
+    "idna": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "version": "3.20",
+      "wheel_url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl"
+    },
+    "iniconfig": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+      "version": "2.3.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl"
+    },
+    "ipykernel": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a6757f790ddc5a6006b813d82da1a9dbb65b3a00f2b6607df776418c6566ec1c",
+      "version": "7.4.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/a5/f8/8b5c10c7f36ab5a3b5c4703669e5b14e44e98782b58e535dd30670e8799a/ipykernel-7.4.0-py3-none-any.whl"
+    },
+    "ipython": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "06158707d8bb83f0bb0f03cc358de185dcf2fe99187bbce03e9971c22616a7c5",
+      "version": "9.19.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/06/1f/e56e6060d8607af0ef806d026914dd8e9ba77c8abd633eef94ce6d9eb529/ipython-9.19.1-py3-none-any.whl"
+    },
+    "ipython-pygments-lexers": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a9462224a505ade19a605f71f8fa63c2048833ce50abc86768a0d81d876dc81c",
+      "version": "1.1.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/d9/33/1f075bf72b0b747cb3288d011319aaf64083cf2efef8354174e3ed4540e2/ipython_pygments_lexers-1.1.1-py3-none-any.whl"
+    },
+    "ipywidgets": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "f2b8cbcaae10252b809fbe4d7470db75c09b769a32cbf816d20e5ca6d3c5a79d",
+      "version": "8.1.9",
+      "wheel_url": "https://files.pythonhosted.org/packages/c3/55/298e9b3b864a198234997e87a1471c1b17d7f3546ace6d18fb5cf1ce24b2/ipywidgets-8.1.9-py3-none-any.whl"
+    },
+    "isoduration": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "b2904c2a4228c3d44f409c8ae8e2370eb21a26f7ac2ec5446df141dde3452042",
+      "version": "20.11.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/7b/55/e5326141505c5d5e34c5e0935d2908a74e4561eca44108fbfb9c13d2911a/isoduration-20.11.0-py3-none-any.whl"
+    },
+    "itsdangerous": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef",
+      "version": "2.2.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/04/96/92447566d16df59b2a776c0fb82dbc4d9e07cd95062562af01e408583fc4/itsdangerous-2.2.0-py3-none-any.whl"
+    },
+    "jedi": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "0fb16d86c4a4c73c37ba518c77419975e30fcc620658a8d14fbb5720cdd34142",
+      "version": "0.20.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/be/c7/71eb0d51cdcbb63b857c931aa4e9218b078b5d9f8ecd383b234f28fe7b0f/jedi-0.20.1-py2.py3-none-any.whl"
+    },
+    "jinja2": {
+      "hash_evidence": "Post-install official wheel re-fetch; hash cross-checked against PyPI metadata because pip report omitted it",
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "version": "3.1.6",
+      "wheel_url": "https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl"
+    },
+    "joblib": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+      "version": "1.6.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl"
+    },
+    "json5": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "2c8b22a893c35cd6a3c5ccbf1dd1c7d02c25dc1b5897fea658f9bf08c2e05f9a",
+      "version": "0.17.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/ae/39/e689b616c4279a821d5842a8a85c1874540f8d58e35028df93f2182120c2/json5-0.17.3-py3-none-any.whl"
+    },
+    "jsonpointer": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "89f391335ee2719ae72149e1bf30a4d4c7c5d92f15a3f53faa8d20cc7c6c7f19",
+      "version": "3.12",
+      "wheel_url": "https://files.pythonhosted.org/packages/72/07/3c953fceee478798f6bdf7b39e0da0793f437e8b5f9e9e1360fba32fb25c/jsonpointer-3.12-py3-none-any.whl"
+    },
+    "jsonschema": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+      "version": "4.26.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl"
+    },
+    "jsonschema-specifications": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+      "version": "2025.9.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl"
+    },
+    "jupyter": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7a59533c22af65439b24bbe60373a4e95af8f16ac65a6c00820ad378e3f7cc83",
+      "version": "1.1.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/38/64/285f20a31679bf547b75602702f7800e74dbabae36ef324f716c02804753/jupyter-1.1.1-py2.py3-none-any.whl"
+    },
+    "jupyter-builder": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "710eb748e5c95d0436ee6854f5e3817db56b6e9976a4c6a1fd155908c7d093f3",
+      "version": "1.3.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/01/ad/15231771ae8631f4ce56830fba6f9a4c36428e5818121e14f1587dc5b88a/jupyter_builder-1.3.1-py3-none-any.whl"
+    },
+    "jupyter-client": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "5f73f24f22fa25192cfff6b23c051932a2473a797b05734aff495b392103e14e",
+      "version": "8.10.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/0f/88/7c548de1f6c2ade7c931a3282da73f9274fa6a1531091be682f89c85efb9/jupyter_client-8.10.0-py3-none-any.whl"
+    },
+    "jupyter-console": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "309d33409fcc92ffdad25f0bcdf9a4a9daa61b6f341177570fdac03de5352485",
+      "version": "6.6.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/ca/77/71d78d58f15c22db16328a476426f7ac4a60d3a5a7ba3b9627ee2f7903d4/jupyter_console-6.6.3-py3-none-any.whl"
+    },
+    "jupyter-core": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "ebf87fdc6073d142e114c72c9e29a9d7ca03fad818c5d300ce2adc1fb0743407",
+      "version": "5.9.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/e7/e7/80988e32bf6f73919a113473a604f5a8f09094de312b9d52b79c2df7612b/jupyter_core-5.9.1-py3-none-any.whl"
+    },
+    "jupyter-events": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c366585253f537a627da52fa7ca7410c5b5301fe893f511e7b077c2d93ec8bcf",
+      "version": "0.12.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/eb/6c/6fcde0c8f616ed360ffd3587f7db9e225a7e62b583a04494d2f069cf64ea/jupyter_events-0.12.1-py3-none-any.whl"
+    },
+    "jupyter-lsp": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "71b954d834e85ff3096400554f2eefaf7fe37053036f9a782b0f7c5e42dadb81",
+      "version": "2.3.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/23/e8/9d61dcbd1dce8ef418f06befd4ac084b4720429c26b0b1222bc218685eff/jupyter_lsp-2.3.1-py3-none-any.whl"
+    },
+    "jupyter-server": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "2a6467606af7dbae2e7e31640030025969e15db6a649eae334af90415dc71dca",
+      "version": "2.21.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/1d/39/91bc08650cc8e3efeb7a83c25e20ebddcc9b70d28b4eb6f51a4fb55da7a4/jupyter_server-2.21.1-py3-none-any.whl"
+    },
+    "jupyter-server-terminals": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "55be353fc74a80bc7f3b20e6be50a55a61cd525626f578dcb66a5708e2007d14",
+      "version": "0.5.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/d1/2d/6674563f71c6320841fc300911a55143925112a72a883e2ca71fba4c618d/jupyter_server_terminals-0.5.4-py3-none-any.whl"
+    },
+    "jupyterlab": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4261910ccf1ecad6e0b3ca0debe96d4fde9735bfc9707509c125aab850e06b81",
+      "version": "4.6.6",
+      "wheel_url": "https://files.pythonhosted.org/packages/69/f0/842ff0c6ed2e9a4d027d32576813ef92c014f72743a3e745e0a9ce9df24b/jupyterlab-4.6.6-py3-none-any.whl"
+    },
+    "jupyterlab-pygments": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "841a89020971da1d8693f1a99997aefc5dc424bb1b251fd6322462a1b8842780",
+      "version": "0.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/b1/dd/ead9d8ea85bf202d90cc513b533f9c363121c7792674f78e0d8a854b63b4/jupyterlab_pygments-0.3.0-py3-none-any.whl"
+    },
+    "jupyterlab-server": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4bd36c7c11d872e15cefa4951e12380a47e6901687165332dd50a007cb367ad9",
+      "version": "2.28.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/23/d3/996332fe24f3c2458b9c353b998570dfa2631763e9a8674ba3f94c0877d0/jupyterlab_server-2.28.1-py3-none-any.whl"
+    },
+    "jupyterlab-widgets": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "40ac1e9955acf116c4d995d9bfa082d86ad9ec6d91c4f134827cf5e0a5eb75e0",
+      "version": "3.0.17",
+      "wheel_url": "https://files.pythonhosted.org/packages/33/ef/6d27fc118f58cb24886da413545a7efb0853d405fddbfd8b2d9ac09fbed4/jupyterlab_widgets-3.0.17-py3-none-any.whl"
+    },
+    "keras": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "836460e480930acbd19bb7a17e62f9ecad40e8a9af9a651fc8d0586a96d27e20",
+      "version": "3.15.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/8d/b3/c9b848bbdba18e765a8051917c0cc82585b64278ce87895f2e521a27438f/keras-3.15.1-py3-none-any.whl"
+    },
+    "kiwisolver": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "1a7587dc335f2c0f5bd577fd0540bd16c66006bdb60f759a1059f025e6c4f071",
+      "version": "1.5.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/bf/9f/6f9e489c188200e6fb3193935501894811e8c97577c8ffe9033589bf3521/kiwisolver-1.5.1-cp311-cp311-win_amd64.whl"
+    },
+    "lark": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c629b661023a014c37da873b4ff58a817398d12635d3bbb2c5a03be7fe5d1e12",
+      "version": "1.3.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/82/3d/14ce75ef66813643812f3093ab17e46d3a206942ce7376d31ec2d36229e7/lark-1.3.1-py3-none-any.whl"
+    },
+    "libclang": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4dd2d3b82fab35e2bf9ca717d7b63ac990a3519c7e312f19fa8e86dcc712f7fb",
+      "version": "18.1.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/0b/2d/3f480b1e1d31eb3d6de5e3ef641954e5c67430d5ac93b7fa7e07589576c7/libclang-18.1.1-py2.py3-none-win_amd64.whl"
+    },
+    "markdown": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "2e30b19cead1968f391206e184ca67dfe6805c2eb8f383fb07b4dc90f8288075",
+      "version": "3.11.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/61/54/188fcc228c71a4ae33244008af08c2e7b1945b657390f56d82dfbe4059f0/markdown-3.11.4-py3-none-any.whl"
+    },
+    "markdown-it-py": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
+      "version": "4.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl"
+    },
+    "markupsafe": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3",
+      "version": "3.0.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/91/89/f2b509f7bf79352e40117824c1070dbeafd4df67031d3fa98165a3134228/markupsafe-3.0.4-cp311-cp311-win_amd64.whl"
+    },
+    "matplotlib": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a24d5fd36e4f0e742c3851dcd20810e56a95633a342e4bf6cb591c678e8fe61f",
+      "version": "3.11.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/66/54/91fe3fdfa29100b4668cbf9721577a10acde6e009694618230e4e7a97527/matplotlib-3.11.2-cp311-cp311-win_amd64.whl"
+    },
+    "matplotlib-inline": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "3c821cf1c209f59fb2d2d64abbf5b23b67bcb2210d663f9918dd851c6da1fcf6",
+      "version": "0.2.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/41/09/5b161152e2d90f7b87f781c2e1267494aef9c32498df793f73ad0a0a494a/matplotlib_inline-0.2.2-py3-none-any.whl"
+    },
+    "mdurl": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "version": "0.1.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl"
+    },
+    "mistune": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d03cec4c8620f21517a996d82d14f3b59c30d79bda2cc6c56bd32b839f18ce6b",
+      "version": "3.4.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/2c/f7/021d590d52c1ac28e3290311776854c6a1c927fa3fb4b25ce74caf937a3d/mistune-3.4.0-py3-none-any.whl"
+    },
+    "ml-dtypes": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "15fa56d3b2b31fce16c13935ff8693f95c42620fe0f81e93d1f2cdee19425540",
+      "version": "0.7.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/16/e0/b8749babde8d45345cd9a7147f7445794958f9b4a39c9020e0695af76d4f/ml_dtypes-0.7.0-cp311-cp311-win_amd64.whl"
+    },
+    "mpmath": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "version": "1.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl"
+    },
+    "multidict": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a789e3d27fc5665cc0477f10a35a89383313e4c9cf8b5e6af7ea71f039cdcc0e",
+      "version": "7.2.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/1f/02/41d769148f32c9bd535fd0ddd946c4e42f38acaddf7899f3bf49d9e67703/multidict-7.2.1-cp311-cp311-win_amd64.whl"
+    },
+    "multiprocess": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "928851ae7973aea4ce0eaf330bbdafb2e01398a91518d5c8818802845564f45c",
+      "version": "0.70.19",
+      "wheel_url": "https://files.pythonhosted.org/packages/86/c2/dec9722dc3474c164a0b6bcd9a7ed7da542c98af8cabce05374abab35edd/multiprocess-0.70.19-py311-none-any.whl"
+    },
+    "namex": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "e2012a474502f1e2251267062aae3114611f07df4224b6e06334c57b0f2ce87c",
+      "version": "0.1.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/b2/bc/465daf1de06409cdd4532082806770ee0d8d7df434da79c76564d0f69741/namex-0.1.0-py3-none-any.whl"
+    },
+    "narwhals": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "b46b33de7b34d75af41bfcb1e1c4cebf9f0426e2c5d1a72a88e57adae9ffefba",
+      "version": "2.30.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/44/ba/8a0631253bf37ddfa3b5723bc1d8f955e77b31ed62ed92698137cc0325ac/narwhals-2.30.0-py3-none-any.whl"
+    },
+    "nbclient": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "ef7fa0d59d6e1d41103933d8a445a18d5de860ca6b613b87b8574accdb3c2895",
+      "version": "0.11.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/36/c9/94d73e5a01c5b926c3fa2496e97d7a8dc28ed5a77c0b2ed712f1a62e6694/nbclient-0.11.0-py3-none-any.whl"
+    },
+    "nbconvert": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "6a143c11c00bf831604da4b1be4347d36ea52367057eb920135d69bc2862fed2",
+      "version": "7.17.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/81/fd/a8d457af68848a8e5c12dd1d84ff35c415db471af78280e0703db4efbb12/nbconvert-7.17.2-py3-none-any.whl"
+    },
+    "nbformat": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "cc6698fa75f4fab8755ead786317815f13a6fee3b53311c0abb1a8b51d52f7ec",
+      "version": "5.11.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/1a/69/ee613f74085ca7103f79cd08d579c4f3177d1d26e5d3d9528d2d6536a707/nbformat-5.11.1-py3-none-any.whl"
+    },
+    "nest-asyncio2": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "86e77b52c3d1496b294af3c944b44213b9b82a12a5ee590c0acc4ca4692ef6c7",
+      "version": "1.7.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/09/ed/559d2915dce85794bc0c36064043da170da50cd98746dcbddd85d5932017/nest_asyncio2-1.7.4-py3-none-any.whl"
+    },
+    "networkx": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+      "version": "3.6.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl"
+    },
+    "nltk": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "769ba5413f265b7d3e87cd163cc28efa01e29eeef8bb6080bc907949d9fcfb51",
+      "version": "3.10.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/a2/04/e7816813e409ca874ba2fcc35455db0e4130b79eb277e1f9edd270ca3c69/nltk-3.10.4-py3-none-any.whl"
+    },
+    "notebook": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "b27b4af6e410e7456cfffc6fb5a764dcfb7a331408907d483024d6ddb5ec05f2",
+      "version": "7.6.5",
+      "wheel_url": "https://files.pythonhosted.org/packages/db/fe/3388224bbb7d9e68ad0325af0164d05c3ae20a8cc78d5d91c218581911d9/notebook-7.6.5-py3-none-any.whl"
+    },
+    "notebook-shim": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "411a5be4e9dc882a074ccbcae671eda64cceb068767e9a3419096986560e1cef",
+      "version": "0.2.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/f9/33/bd5b9137445ea4b680023eb0469b2bb969d61303dedb2aac6560ff3d14a1/notebook_shim-0.2.4-py3-none-any.whl"
+    },
+    "numpy": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "e8213002e427c69c45a52bbd94163084025f533a55a59d6f9c5b820774ef3303",
+      "version": "2.2.6",
+      "wheel_url": "https://files.pythonhosted.org/packages/31/0a/f354fb7176b81747d870f7991dc763e157a934c717b67b58456bc63da3df/numpy-2.2.6-cp311-cp311-win_amd64.whl"
+    },
+    "opt-einsum": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd",
+      "version": "3.4.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/23/cd/066e86230ae37ed0be70aae89aabf03ca8d9f39c8aea0dec8029455b5540/opt_einsum-3.4.0-py3-none-any.whl"
+    },
+    "optree": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4a9fcfd7cc61d4b8f39a483ef920e3573928cc3ca6b33c757be6079a6f5ceb41",
+      "version": "0.20.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/da/a8/d28c1fe0f0c8a4eb332f73cae896abab6d4ec40605b406c6a91f792034e0/optree-0.20.0-cp311-cp311-win_amd64.whl"
+    },
+    "overrides": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c7ed9d062f78b8e4c1a7b70bd8796b35ead4d9f510227ef9c5dc7626c60d7e49",
+      "version": "7.7.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/2c/ab/fc8290c6a4c722e5514d80f62b2dc4c4df1a68a41d1364e625c35990fcf3/overrides-7.7.0-py3-none-any.whl"
+    },
+    "packaging": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "version": "26.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl"
+    },
+    "pandas": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "f086f6fe114e19d92014a1966f43a3e62285109afe874f067f5abbdcbb10e59c",
+      "version": "2.3.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/8e/59/712db1d7040520de7a4965df15b774348980e6df45c129b8c64d0dbe74ef/pandas-2.3.3-cp311-cp311-win_amd64.whl"
+    },
+    "pandocfilters": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "93be382804a9cdb0a7267585f157e5d1731bbe5545a85b268d6f5fe6232de2bc",
+      "version": "1.5.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/ef/af/4fbc8cab944db5d21b7e2a5b8e9211a03a79852b1157e2c102fcc61ac440/pandocfilters-1.5.1-py2.py3-none-any.whl"
+    },
+    "parso": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a8926eb2a1b915486941fdbd31e86a4baf88fe8c210f25f2f35ecec5b574ca1c",
+      "version": "0.8.7",
+      "wheel_url": "https://files.pythonhosted.org/packages/99/5d/8268b644392ee874ee82a635cd0df1773de230bde356c38de28e298392cc/parso-0.8.7-py2.py3-none-any.whl"
+    },
+    "pillow": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3",
+      "version": "13.0.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/7d/f6/6e2d96413e4c9dbec12ea584d9e646d602877d4cce3ea669099f959deac6/pillow-13.0.0-cp311-cp311-win_amd64.whl"
+    },
+    "pip": {
+      "provenance": "Existing project venv bootstrap distribution; no wheel hash recorded by installation report",
+      "version": "26.2.2"
+    },
+    "platformdirs": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea",
+      "version": "4.14.9",
+      "wheel_url": "https://files.pythonhosted.org/packages/3b/e7/fc53dfd2f9469cce9be9c58385bdcdb5087e790c135c9dadd4cc8401bb3d/platformdirs-4.14.9-py3-none-any.whl"
+    },
+    "pluggy": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+      "version": "1.7.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl"
+    },
+    "prometheus-client": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "fa93d06737aa02bacd05794768508bb97d2fbee28cb3bca04eaae92f0ca953d6",
+      "version": "0.26.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/eb/a3/b69efbf4143b5b9859b977770bbbabcc2796b702fa69dc40271e45cd5a56/prometheus_client-0.26.0-py3-none-any.whl"
+    },
+    "prompt-toolkit": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "01c0891d7f9237d5e339f7d3e42cdae80b7534abb1c7c0e3352efba6231492f2",
+      "version": "3.0.53",
+      "wheel_url": "https://files.pythonhosted.org/packages/54/6f/84908cad2d6aa5144abcf7b42709fe4fdb459bc640ec7ac5786e7693dabc/prompt_toolkit-3.0.53-py3-none-any.whl"
+    },
+    "propcache": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "e904d4d01f36bd6e197590be1533c44e06058771e0746dd073a8ebb3ef880858",
+      "version": "0.5.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/0a/8a/3db6a3543d8101263b4c52978b6276a04ead2caff2c5ab880d934f47bd89/propcache-0.5.4-cp311-cp311-win_amd64.whl"
+    },
+    "protobuf": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a300819d441e078a5608c0d3c709796bb548136058fda017ae51d425b44fd353",
+      "version": "7.36.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/8a/55/b77bda4e5e5f5971fb51b07663694690e9afdb9402136c16a522bd621cad/protobuf-7.36.2-cp310-abi3-win_amd64.whl"
+    },
+    "psutil": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+      "version": "7.2.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl"
+    },
+    "pure-eval": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "96cae060a313cfaad51bb761278bfb0e62dc0248d9315a81173752dc546cd37a",
+      "version": "0.2.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/6d/18/83376915176eb058cb86470eb7396388a13350b09a8f233a79303bbcbc5b/pure_eval-0.2.4-py3-none-any.whl"
+    },
+    "pyahocorasick": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "cb75c32f73be3f70435e49bbc5518105b54f1320a51e7da18ac989bfe93f6c1c",
+      "version": "2.3.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/12/63/7072ae6d6458518c277b256a14dd1b20726192e880915b4f6d3daeb0700d/pyahocorasick-2.3.1-cp311-cp311-win_amd64.whl"
+    },
+    "pyarrow": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "5f681458e4fb81aefef50d3a8a432fe92f8480a87693616f9d95e95ceac8844c",
+      "version": "26.0.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/bf/aa/afb7321eaed5f65332aa691fcd892bf67d0289e2ba884c8ce592d3188a26/pyarrow-26.0.1-cp311-cp311-win_amd64.whl"
+    },
+    "pycparser": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+      "version": "3.12",
+      "wheel_url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl"
+    },
+    "pydeck": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d8a47c11c81fb12d51b1feb42427ff4f0e13cb599e48931021b2cba98b6849a6",
+      "version": "0.9.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/6f/34/3998411437aff304a9ed4fa37a6fe1ef3132bcd2b5eac59851b80c86123c/pydeck-0.9.3-py2.py3-none-any.whl"
+    },
+    "pygments": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "version": "2.21.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl"
+    },
+    "pyparsing": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "version": "3.3.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/38/bb/d215ee7c73b61497b28a5503f9f53523f294fcc936762b7caf90e0c1c2b5/pyparsing-3.3.3-py3-none-any.whl"
+    },
+    "pytest": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+      "version": "9.2.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl"
+    },
+    "python-dateutil": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "version": "4.0.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl"
+    },
+    "python-json-logger": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "158a52126fcd6869e09574d2b66272666f3dc8f468c62637ef9a1fa883719cb9",
+      "version": "4.2.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/dc/55/6467fde553886cb293e41538f3a8b4e4fd4688c6df242cf982162d8367fb/python_json_logger-4.2.0-py3-none-any.whl"
+    },
+    "python-multipart": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "ebacd224bd686eee2f9aa1066a657affe07435a185834e05e5235e2e59173e91",
+      "version": "0.0.34",
+      "wheel_url": "https://files.pythonhosted.org/packages/f5/0e/090c52b122d8ec5fa37942c1410fea9cf04ce98bca0c84dde7f0aa11594d/python_multipart-0.0.34-py3-none-any.whl"
+    },
+    "pytz": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+      "version": "2026.6",
+      "wheel_url": "https://files.pythonhosted.org/packages/b6/25/564f3fc5b70c1398d706c51f2b1470d0ea0b1b2f96fee67877b6f5bdf3b6/pytz-2026.6-py2.py3-none-any.whl"
+    },
+    "pywinpty": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a58997fa8519694725dca4a297aa7bebada3675263742cfb12fbc5eb09d466e7",
+      "version": "3.1.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/95/51/8888f89c6bfe07fd8be731d3de26a3ca52d06c7a5094168ff39f3e004637/pywinpty-3.1.2-cp311-cp311-win_amd64.whl"
+    },
+    "pyyaml": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "0db75f402e99c25239003a499c214a61947b4ef5312af34711d4c63e5c179318",
+      "version": "6.0.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/7f/c6/ffe94f3159f3543b1ea1702519e1e0a74a67f3a255c286c1f00d51780b82/pyyaml-6.0.4-cp311-cp311-win_amd64.whl"
+    },
+    "pyzmq": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "df98c790f86b6aa2378b4bb94dec7b85b0adb195b880b41e429a4990aed2a8c9",
+      "version": "27.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/9e/3b/d3f6c6a3d46781f723ceb90fdfafe403fbcc5494b440e70c37c60e3acfdc/pyzmq-27.3.0-cp311-cp311-win_amd64.whl"
+    },
+    "referencing": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+      "version": "0.37.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl"
+    },
+    "regex": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "9831ef1f121faebeac410cdb7bba52038300f7efbb54128b751ce037be70bca1",
+      "version": "2026.11.30",
+      "wheel_url": "https://files.pythonhosted.org/packages/7c/32/5280754200cbfc0bf03b21817c2caf1af32e3e743998a810c9527487bea1/regex-2026.11.30-cp311-cp311-win_amd64.whl"
+    },
+    "requests": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "version": "2.34.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl"
+    },
+    "rfc3339-validator": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "24f6ec1eda14ef823da9e36ec7113124b39c04d50a4d3d3a3c2859577e7791fa",
+      "version": "0.1.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/7b/44/4e421b96b67b2daff264473f7465db72fbdf36a07e05494f50300cc7b0c6/rfc3339_validator-0.1.4-py2.py3-none-any.whl"
+    },
+    "rfc3986-validator": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "2f235c432ef459970b4306369336b9d5dbdda31b510ca1e327636e01f528bfa9",
+      "version": "0.1.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/9e/51/17023c0f8f1869d8806b979a2bffa3f861f26a3f1a66b094288323fba52f/rfc3986_validator-0.1.1-py2.py3-none-any.whl"
+    },
+    "rfc3987-syntax": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "6c3d97604e4c5ce9f714898e05401a0445a641cfa276432b0a648c80856f6a3f",
+      "version": "1.1.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/7e/71/44ce230e1b7fadd372515a97e32a83011f906ddded8d03e3c6aafbdedbb7/rfc3987_syntax-1.1.0-py3-none-any.whl"
+    },
+    "rich": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+      "version": "15.0.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl"
+    },
+    "rpds-py": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "ce4d4f52e2a4324396caddbd45a97d8d7be5f42edd25d2355282a9c34f9b2f7f",
+      "version": "2026.9.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/df/c9/384a9b62f8cd89c8e3e609b8c9052c140e8c01d807261e0517c904b8bf29/rpds_py-2026.9.1-cp311-cp311-win_amd64.whl"
+    },
+    "safetensors": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f",
+      "version": "0.8.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/1b/6d/3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2/safetensors-0.8.0-cp310-abi3-win_amd64.whl"
+    },
+    "scikit-learn": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "220fa18152852a5ce29c49e1eaba9d44ec44631cd2e5cf65f5a40eafa5ab3412",
+      "version": "1.9.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/29/8a/8d1e888fe3d0dd4e2a1f3356dad703eed569aaf673e222b6f647005ad30f/scikit_learn-1.9.1-cp311-cp311-win_amd64.whl"
+    },
+    "scipy": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff",
+      "version": "1.17.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/95/da/0d1df507cf574b3f224ccc3d45244c9a1d732c81dcb26b1e8a766ae271a8/scipy-1.17.1-cp311-cp311-win_amd64.whl"
+    },
+    "seaborn": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987",
+      "version": "0.13.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/83/11/00d3c3dfc25ad54e731d91449895a79e4bf2384dc3ac01809010ba88f6d5/seaborn-0.13.2-py3-none-any.whl"
+    },
+    "send2trash": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7f540296d59744fbf2f88b0d6f3a484af78c94d3c20e0875a4d5eed61aef037c",
+      "version": "2.2.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/b2/de/7a9e77bd4c5f6eb11d90eb75807c1e1f0ea54997b05ae86d6fc5fa080c04/send2trash-2.2.0-py3-none-any.whl"
+    },
+    "setuptools": {
+      "provenance": "Existing project venv bootstrap distribution; no wheel hash recorded by installation report",
+      "version": "79.0.1"
+    },
+    "six": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "version": "1.17.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl"
+    },
+    "soupsieve": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "03bbb16915c1e13a4746fdc84a97e5999888aae3208516604d7bfc786aba0aef",
+      "version": "4.1.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/e6/50/3ff53ec2d16bac3a7b21def7c2773a32a5aebe45d01c6adf96b685cb6504/soupsieve-4.1.4-py3-none-any.whl"
+    },
+    "stack-data": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d5558e0c25a4cb0853cddad3d77da9891a08cb85dd9f9f91b9f8cd66e511e695",
+      "version": "0.6.3",
+      "wheel_url": "https://files.pythonhosted.org/packages/f1/7b/ce1eafaf1a76852e2ec9b22edecf1daa58175c090266e9f6c64afcd81d91/stack_data-0.6.3-py3-none-any.whl"
+    },
+    "starlette": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+      "version": "1.10.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/88/2e/947cfe02def9371c07cd5bf5b6b61c829e9aecb9904db02a66cfafbc1eec/starlette-1.10.0-py3-none-any.whl"
+    },
+    "streamlit": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "b2948b95574fcd2b70471b81d2fbade50ee1a5b56aefb914516940207b775381",
+      "version": "1.68.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/d0/65/14b7bc96713115044de2728cc07534365f1eba880de20f6f9fa0f1869110/streamlit-1.68.0-py3-none-any.whl"
+    },
+    "sympy": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "version": "1.14.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl"
+    },
+    "tensorboard": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "9dc9f978cb84c0723acf9a345d96c184f0293d18f166bb8d59ee098e6cfaaba6",
+      "version": "2.20.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/9c/d9/a5db55f88f258ac669a92858b70a714bbbd5acd993820b41ec4a96a4d77f/tensorboard-2.20.0-py3-none-any.whl"
+    },
+    "tensorboard-data-server": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7e0610d205889588983836ec05dc098e80f97b7e7bbff7e994ebb78f578d0ddb",
+      "version": "0.7.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/7a/13/e503968fefabd4c6b2650af21e110aa8466fe21432cd7c43a84577a89438/tensorboard_data_server-0.7.2-py3-none-any.whl"
+    },
+    "tensorflow": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7551558a48c2e2f6c32a1537f06c654a9df1408a1c18e7b99c3caafbd03edfe3",
+      "version": "2.20.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/e3/f8/9246d3c7e185a29d7359d8b12b3d70bf2c3150ecf1427ec1382290e71a56/tensorflow-2.20.0-cp311-cp311-win_amd64.whl"
+    },
+    "termcolor": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5",
+      "version": "3.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/33/d1/8bb87d21e9aeb323cc03034f5eaf2c8f69841e40e4853c2627edf8111ed3/termcolor-3.3.0-py3-none-any.whl"
+    },
+    "terminado": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a4468e1b37bb318f8a86514f65814e1afc977cf29b3992a4500d9dd305dcceb0",
+      "version": "0.18.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/6a/9e/2064975477fdc887e47ad42157e214526dcad8f317a948dee17e1659a62f/terminado-0.18.1-py3-none-any.whl"
+    },
+    "textsearch": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "1bbc4cc36300fbf0bbaa865500f84e907c85f6a48faf37da6e098407b405ed09",
+      "version": "0.0.24",
+      "wheel_url": "https://files.pythonhosted.org/packages/e2/0f/6f08dd89e9d71380a369b1f5b6c97a32d62fc9cfacc1c5b8329505b9e495/textsearch-0.0.24-py2.py3-none-any.whl"
+    },
+    "threadpoolctl": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+      "version": "3.8.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/54/1b/831f2de4840a25db1dd7b1afea433ccafe6bb10aca07e13264f2079462d0/threadpoolctl-3.8.0-py3-none-any.whl"
+    },
+    "tinycss2": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "3415ba0f5839c062696996998176c4a3751d18b7edaaeeb658c9ce21ec150661",
+      "version": "1.5.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/60/45/c7b5c3168458db837e8ceab06dc77824e18202679d0463f0e8f002143a97/tinycss2-1.5.1-py3-none-any.whl"
+    },
+    "tokenizers": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48",
+      "version": "0.22.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl"
+    },
+    "torch": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "69b3785d28be5a9c56ab525788ec5000349ec59132a74b7d5e954b905015b992",
+      "version": "2.9.1+cpu",
+      "wheel_url": "https://download-r2.pytorch.org/whl/cpu/torch-2.9.1%2Bcpu-cp311-cp311-win_amd64.whl"
+    },
+    "tornado": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "5cb82ca38596e1350fceaf994f287847f82f7b8436380d36ba0937a03107d0ee",
+      "version": "6.6.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/36/57/35439a779582e3b19c98e799b6a41519fb3bdaa3a21b7a94ce4dd7b3b732/tornado-6.6.1-cp311-abi3-win_amd64.whl"
+    },
+    "tqdm": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "version": "4.70.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl"
+    },
+    "traitlets": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "f775618166caa0396c8e337099240f2bd3e5e917d203b2e6fbe21a58d3cb1f6b",
+      "version": "5.16.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/ad/66/0d785f0bc5e4315a96c989bb476d0fc07ea4f85132550c7b156ca2035d52/traitlets-5.16.1-py3-none-any.whl"
+    },
+    "transformers": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "4c9e9de11333ddfe5114bc872c9f370509198acf0b87a832a0ab9458e2bd0550",
+      "version": "4.57.6",
+      "wheel_url": "https://files.pythonhosted.org/packages/03/b8/e484ef633af3887baeeb4b6ad12743363af7cce68ae51e938e00aaa0529d/transformers-4.57.6-py3-none-any.whl"
+    },
+    "typing-extensions": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "version": "4.16.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl"
+    },
+    "tzdata": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "version": "2026.6",
+      "wheel_url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl"
+    },
+    "uri-template": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a44a133ea12d44a0c0f06d7d42a52d71282e77e2f937d8abd5655b8d56fc1363",
+      "version": "1.3.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/e7/00/3fca040d7cf8a32776d3d81a00c8ee7457e00f80c649f1e4a863c8321ae9/uri_template-1.3.0-py3-none-any.whl"
+    },
+    "urllib3": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+      "version": "2.8.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl"
+    },
+    "uvicorn": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d",
+      "version": "0.55.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/d2/05/3f8e143f2180eb21ed5e28b3c319143960c797c68852744c4d9116480928/uvicorn-0.55.0-py3-none-any.whl"
+    },
+    "watchdog": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "f6e0da274cc1610b37ff7afe0c2a2b454308a0684efea0bfb7bedaa530b08106",
+      "version": "7.1.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/31/57/ff9edd8e7c1b9a0749c5db4dd154667140a3b8414659960fe182d18d6b4e/watchdog-7.1.1-py3-none-win_amd64.whl"
+    },
+    "wcwidth": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "83392b339571c9f1161a360079229c65099c96801433fb71757ab183ce9742b0",
+      "version": "0.9.5",
+      "wheel_url": "https://files.pythonhosted.org/packages/4c/f8/f192d5bb1ef6d373ab68e6797480bdc07f43650b8badecf61b96f046b598/wcwidth-0.9.5-cp310-abi3-win_amd64.whl"
+    },
+    "webcolors": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "032c727334856fc0b968f63daa252a1ac93d33db2f5267756623c210e57a4f1d",
+      "version": "25.10.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/e2/cc/e097523dd85c9cf5d354f78310927f1656c422bd7b2613b2db3e3f9a0f2c/webcolors-25.10.0-py3-none-any.whl"
+    },
+    "webencodings": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "7fab6269c8bf237c657876b52058ccb182e861518d1c695c1a9aaa8c1c105d5b",
+      "version": "0.6.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/77/c6/040cbc72480d789a5f40d63fb484d3106554c4dfa2d2b70ad5022057750f/webencodings-0.6.1-py3-none-any.whl"
+    },
+    "websocket-client": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "e1a673830a9c7bfa47b1cd3d5e4178f4c9651d80a4eab02c9c23a1c3ec6250ce",
+      "version": "1.9.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/d5/d2/cc4dc1271e464942db7ee278baae2daa99ee77cb2af744025c04da585a3e/websocket_client-1.9.2-py3-none-any.whl"
+    },
+    "websockets": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "e4beaef2f4796558e738e15ca0b8802e35f419a9fa374a978e41706f43c48b26",
+      "version": "17.4",
+      "wheel_url": "https://files.pythonhosted.org/packages/55/66/00ca8b75a634c9fcf70579f9a242b96a7f7a3abeb21a02e2380fff491d2c/websockets-17.4-cp311-cp311-win_amd64.whl"
+    },
+    "werkzeug": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab",
+      "version": "3.1.9",
+      "wheel_url": "https://files.pythonhosted.org/packages/a1/38/df03f564f43cec2684823f3cccae1a652ee7face1cbaa76fb223096e64d7/werkzeug-3.1.9-py3-none-any.whl"
+    },
+    "wheel": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "version": "0.48.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl"
+    },
+    "widgetsnbextension": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "a31a8774885b96fe825462f5d6496166f0c7cae111195b6465c801d230eb5a4e",
+      "version": "4.0.16",
+      "wheel_url": "https://files.pythonhosted.org/packages/34/95/40e17e20046b7bc820d29d09ae84ec157ec8dd6e6f6cd722626292c31b2e/widgetsnbextension-4.0.16-py3-none-any.whl"
+    },
+    "wrapt": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "04703a2a4eea122c3a6b3af89e72bbbaa20779e5c7199c3d06e3fcb6601bc7d4",
+      "version": "2.5.2",
+      "wheel_url": "https://files.pythonhosted.org/packages/46/aa/196ab4e3584e547fcb6c4a622934aae14077c367b86f57a5ab5e76a47203/wrapt-2.5.2-cp311-cp311-win_amd64.whl"
+    },
+    "xxhash": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "306a5538aa1152a3c411ebcce31a824721159495f391290ddcfa5b3f07c051a5",
+      "version": "4.1.0",
+      "wheel_url": "https://files.pythonhosted.org/packages/5d/5f/299d6c8733add97f1b3e25f102dc473cd25b7ca147e6a828ec560c9740f2/xxhash-4.1.0-cp311-cp311-win_amd64.whl"
+    },
+    "yarl": {
+      "hash_evidence": "pip install report archive hash",
+      "sha256": "d7306dee25b8a0e737363f347362b875094b4dc4e367311470656ae420fdbf8e",
+      "version": "1.25.1",
+      "wheel_url": "https://files.pythonhosted.org/packages/aa/9d/8cdceec66a9b940700cb45931741403f045b162afd79bcb93c41cadd0972/yarl-1.25.1-cp311-cp311-win_amd64.whl"
+    }
+  },
+  "platform": "Windows x64 CPU",
+  "python": "3.11.18",
+  "runtime_packages": [
+    "absl-py",
+    "altair",
+    "anyascii",
+    "anyio",
+    "astunparse",
+    "attrs",
+    "certifi",
+    "charset-normalizer",
+    "click",
+    "cloudpickle",
+    "colorama",
+    "contractions",
+    "defusedxml",
+    "emoji",
+    "filelock",
+    "flatbuffers",
+    "fsspec",
+    "gast",
+    "google-pasta",
+    "grpcio",
+    "h11",
+    "h5py",
+    "huggingface-hub",
+    "idna",
+    "itsdangerous",
+    "jinja2",
+    "joblib",
+    "jsonschema",
+    "jsonschema-specifications",
+    "keras",
+    "libclang",
+    "markdown",
+    "markdown-it-py",
+    "markupsafe",
+    "mdurl",
+    "ml-dtypes",
+    "mpmath",
+    "namex",
+    "narwhals",
+    "networkx",
+    "nltk",
+    "numpy",
+    "opt-einsum",
+    "optree",
+    "packaging",
+    "pandas",
+    "pillow",
+    "protobuf",
+    "psutil",
+    "pyahocorasick",
+    "pyarrow",
+    "pydeck",
+    "pygments",
+    "python-dateutil",
+    "python-multipart",
+    "pytz",
+    "pyyaml",
+    "referencing",
+    "regex",
+    "requests",
+    "rich",
+    "rpds-py",
+    "safetensors",
+    "scikit-learn",
+    "scipy",
+    "setuptools",
+    "six",
+    "starlette",
+    "streamlit",
+    "sympy",
+    "tensorboard",
+    "tensorboard-data-server",
+    "tensorflow",
+    "termcolor",
+    "textsearch",
+    "threadpoolctl",
+    "tokenizers",
+    "torch",
+    "tqdm",
+    "transformers",
+    "typing-extensions",
+    "tzdata",
+    "urllib3",
+    "uvicorn",
+    "watchdog",
+    "websockets",
+    "werkzeug",
+    "wheel",
+    "wrapt"
+  ],
+  "schema_version": 1
+}
