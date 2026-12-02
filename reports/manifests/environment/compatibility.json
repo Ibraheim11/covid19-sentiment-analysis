@@ -1,0 +1,113 @@
+{
+  "available_ram_after_mib": 2283.1,
+  "available_ram_before_mib": 2071.8,
+  "cases": [
+    {
+      "case": "common",
+      "library_imports": [
+        {
+          "name": "numpy",
+          "pass": true
+        },
+        {
+          "name": "pandas",
+          "pass": true
+        },
+        {
+          "name": "sklearn",
+          "pass": true
+        },
+        {
+          "name": "emoji",
+          "pass": true
+        },
+        {
+          "name": "contractions",
+          "pass": true
+        },
+        {
+          "name": "jupyter",
+          "pass": true
+        },
+        {
+          "name": "ipykernel",
+          "pass": true
+        },
+        {
+          "name": "matplotlib",
+          "pass": true
+        },
+        {
+          "name": "seaborn",
+          "pass": true
+        },
+        {
+          "name": "datasets",
+          "pass": true
+        },
+        {
+          "name": "pytest",
+          "pass": true
+        },
+        {
+          "name": "psutil",
+          "pass": true
+        }
+      ],
+      "returncode": 0,
+      "sampled_peak_process_tree_rss_mib": 236.3,
+      "seconds": 55.06
+    },
+    {
+      "case": "tensorflow",
+      "returncode": 0,
+      "sampled_peak_process_tree_rss_mib": 379.5,
+      "seconds": 5.88
+    },
+    {
+      "case": "transformers",
+      "returncode": 0,
+      "sampled_peak_process_tree_rss_mib": 428.4,
+      "seconds": 7.47,
+      "synthetic_serialization_pass": true,
+      "torch_cpu_pass": true
+    },
+    {
+      "case": "nltk",
+      "returncode": 0,
+      "sampled_peak_process_tree_rss_mib": 502.8,
+      "seconds": 5.67
+    },
+    {
+      "case": "streamlit",
+      "returncode": 0,
+      "sampled_peak_process_tree_rss_mib": 58.0,
+      "seconds": 1.19
+    }
+  ],
+  "cpu_only": true,
+  "evidence_mode": "synthetic_compatibility",
+  "platform": "win32",
+  "python": "3.11.18",
+  "versions": {
+    "accelerate": "1.16.0",
+    "contractions": "0.1.73",
+    "datasets": "5.0.1",
+    "emoji": "2.16.0",
+    "ipykernel": "7.4.0",
+    "jupyter": "1.1.1",
+    "keras": "3.15.1",
+    "matplotlib": "3.11.2",
+    "nltk": "3.10.4",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pip": "26.2.2",
+    "pytest": "9.2.0",
+    "scikit-learn": "1.9.1",
+    "seaborn": "0.13.2",
+    "streamlit": "1.68.0",
+    "tensorflow": "2.20.0",
+    "torch": "2.9.1+cpu",
+    "transformers": "4.57.6"
+  }
+}
