@@ -4,7 +4,7 @@ Author: **AI Engineer : Ibrahem Ashraf Shaldoum**
 
 An academic NLP project to compare Simple RNN, Bidirectional LSTM and DistilBERT on COVID-19 Twitter sentiment, then serve saved models through a Streamlit application.
 
-**Status: M1 accepted and merged; M2 data engineering and EDA verified on `feature/m2-data-eda`.** Strict CSV/schema loading, label simplification, deterministic identities, whitespace duplicate/contamination handling, aggregate EDA and an executed privacy-redacted notebook are implemented. No full NLP cleaning, final splits, tokenizer fitting, pretrained downloads, sentiment training or app is implemented. The repository remains private; see the [M2 acceptance report](docs/m2_acceptance_report.md).
+**Status: M2 accepted and merged; M3 preprocessing, splitting and train-only encoding implemented on `feature/m3-nlp-preprocessing`.** The offline cleaner, common eligibility/splits, trusted shared artifacts and executed privacy-redacted notebook Parts 1–4 are available. No sentiment model or app is trained/implemented. The repository remains private; see the [M3 acceptance report](docs/m3_acceptance_report.md) and historical [M2 report](docs/m2_acceptance_report.md).
 
 ## Assignment and classes
 
@@ -42,7 +42,7 @@ These files are not included in Git or the remote baseline. Preserve original by
 | Corona_NLP_train.csv | 10,500,262 | `684ff5f7382c7de2a3beb06fdc8d15520ab982f08b8124254b0c62586d146915` |
 | Corona_NLP_test.csv | 1,002,494 | `73ae36853128f9013c1c44b219ffe61aa7c6b8bc643b1566f97564a454a42dd2` |
 
-The M0 whitespace simulation is now independently reproduced by the actual M2 pipeline: **41,143** eligible representatives after 13 duplicate excess exclusions and one external overlap exclusion. This generated whitespace-stage dataset is provisional; M3 cleaning/collision checks can change eligibility and class counts.
+The M2 whitespace stage retains **41,143** representatives. M3 retains **40,858** after 34 cleaned-empty, 5 conflicting-label, 14 external-overlap and 232 additional duplicate excess exclusions. All **3,798** external records remain, including two explicit recurrent cleaned-empty statuses.
 
 ## Windows CPU installation and verification
 
@@ -60,7 +60,7 @@ Use 64-bit **CPython 3.11.18** and verify available RAM/disk before setup. Run f
 & '.\.venv\Scripts\python.exe' -m scripts.check_project --sources
 ```
 
-`requirements.txt` pins the complete installed Windows CPU application dependency closure. `requirements-dev.txt` includes that manifest and pins notebook, visualization, training utilities and test dependencies. `requirements-ci.txt` installs only the small foundation-test closure. The sanitized [dependency provenance](reports/manifests/environment/dependencies.json) records actual versions and wheel hashes/official source URLs. These are verified Windows locks; another OS or external GPU runtime requires its own compatibility gate.
+`requirements.txt` pins the complete installed Windows CPU application dependency closure. `requirements-dev.txt` includes that manifest and pins notebook, visualization, training utilities and test dependencies. `requirements-ci.txt` installs the synthetic foundation/data/NLP/split test closure without TensorFlow, PyTorch or NLTK resource downloads. The sanitized [dependency provenance](reports/manifests/environment/dependencies.json) records actual versions and wheel hashes/official source URLs. These are verified Windows locks; another OS or external GPU runtime requires its own compatibility gate.
 
 Run setup once with network access. The only provisioned NLTK packages are `stopwords`, `wordnet` and `averaged_perceptron_tagger_eng`; their [manifest](reports/manifests/environment/resource_manifest.json) records licenses, IDs and file hashes. `--check` is offline and fails on missing/changed files. No `punkt` or optional multilingual resource is needed by the approved design. Runtime modules never provision resources.
 
@@ -85,7 +85,21 @@ The pipeline verifies strict ISO-8859-1 CSV field content against pandas, select
 
 [Executed notebook](notebooks/sentiment_analysis.ipynb): all five implemented code cells execute with the project interpreter; source previews are explicitly redacted. It covers loading, head/shape/info, selection/labels, EDA and all three Part 1 questions. This partial M2 notebook is not the final M9 academic submission. Its user-requested filename supersedes the historical planned filename; only one academic notebook is created.
 
-[Aggregate statistics](reports/manifests/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e/aggregate_statistics.json), [dataset manifest](reports/manifests/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e/dataset_manifest.json) and [five 220-dpi figures](reports/figures/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e) are tracked. Raw/eligible texts, external inputs, exclusions, identity payloads and full group lineage stay under ignored `data/processed/<dataset_id>`. Repeated identical inputs produce identical data, aggregate and figure hashes. The manifest records digests rather than sample-level private payloads. NLTK/full NLP processing, cleaned collisions, practical near duplicates and final common split manifests remain M3 work.
+[Aggregate statistics](reports/manifests/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e/aggregate_statistics.json), [M2 manifest](reports/manifests/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e/dataset_manifest.json) and [five 220-dpi figures](reports/figures/ff6b70ae5ba326fc1f42a3cdb3d82cdbbac87e769585ce18b71801a1c118302e) preserve historical M2 evidence. Raw/eligible texts, external inputs, exclusions, identity payloads and full group lineage stay under ignored `data/processed/<dataset_id>`.
+
+## Reproduce M3 locally
+
+Reuse the verified environment and offline NLTK resources. From the repository root:
+
+```powershell
+& '.\.venv\Scripts\python.exe' -m scripts.prepare_m3 --fresh
+& '.\.venv\Scripts\python.exe' -m scripts.verify_m3
+& '.\.venv\Scripts\python.exe' -m scripts.execute_m3_notebook
+```
+
+The [final M3 manifest](reports/manifests/8cedeef950f6321e6af476df49746cb979ffa9eafbed20105d3f8a810be8d704/dataset_manifest.json) binds the fixed cleaner/resources, common splits, artifacts and private lineage. Training/validation/internal-test sizes are **32,687 / 4,086 / 4,085**. Only training fits LabelEncoder and Keras Tokenizer: 34,395 unique training tokens, cap 20,000, pad 0, OOV 1, recurrent length 28, post padding/truncation. The two generated pickles remain ignored under `saved_models`; readable sequence settings and aggregate provenance are tracked. Never load arbitrary pickles.
+
+The notebook executes Parts 1–4 using synthetic preprocessing examples and aggregate real-data evidence. The bounded character 5-gram near-duplicate audit is audit-only; comparison limits and index saturation leave residual approximate/semantic overlap risk. Future DistilBERT uses unchanged raw text and the common sample IDs/splits, with max_length=128. No TF-IDF, sentiment training or transformer download occurs in M3.
 
 ## Documentation navigation
 
@@ -129,4 +143,4 @@ Ignore raw/processed data, assignment PDF, credentials/local settings, model wei
 
 Future large models belong in a trusted, checksum-verified permission-appropriate archive/release rather than direct Git commits. Raw data or model publication requires the appropriate rights and explicit action authorization. Pickles must be trusted project-generated artifacts; never load arbitrary uploaded bundles. Final submission must remain runnable with separately supplied verified weights and honest run provenance.
 
-**Stop after M2. Its PR merge and M3 require explicit human approval.**
+**Stop after M3. Do not merge its PR or start M4 without explicit human approval.**

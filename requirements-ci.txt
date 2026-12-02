@@ -11,3 +11,16 @@ python-dateutil==4.0.0
 pytz==2026.6
 six==1.17.0
 tzdata==2026.6
+anyascii==0.3.3
+click==8.5.1
+contractions==0.1.73
+emoji==2.16.0
+joblib==1.6.0
+nltk==3.10.4
+pyahocorasick==2.3.1
+regex==2026.11.30
+scikit-learn==1.9.1
+scipy==1.17.1
+textsearch==0.0.24
+threadpoolctl==3.8.0
+tqdm==4.70.1
