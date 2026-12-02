@@ -159,4 +159,10 @@ Ignore raw/processed data, assignment PDF, credentials/local settings, model wei
 
 Future large models belong in a trusted, checksum-verified permission-appropriate archive/release rather than direct Git commits. Raw data or model publication requires the appropriate rights and explicit action authorization. Pickles must be trusted project-generated artifacts; never load arbitrary uploaded bundles. Final submission must remain runnable with separately supplied verified weights and honest run provenance.
 
-**Stop after M4. Do not merge its PR or start M5 without explicit human approval.**
+**Stop after M5. Do not merge its PR or start M6 without explicit human approval.**
+
+## M5 BiLSTM training and verified artifacts
+
+The [M5 report](docs/m5_acceptance_report.md) and [acceptance record](reports/manifests/m5/acceptance.json) document the genuine full CPU run on the unchanged M3 splits. The executed notebook Part 6 loads verified artifacts without retraining, shows actual validation metrics and learning curves, and answers the LSTM theory questions. Neither test partition has been evaluated.
+
+The local ignored `saved_models/lstm_model.keras` is bound to the extended [bundle manifest](saved_models/artifact_manifest.json); accepted RNN and shared M3 payloads remain unchanged. Weights and datasets were not uploaded. Use only separately supplied trusted payloads whose hashes match the manifests. Commands: `python -m scripts.train_bilstm integrity`, `python -m scripts.verify_bilstm_artifacts`, `python -m scripts.execute_m5_notebook`. Full training has already completed and should not be repeated; checkpoint resume requires the identical recorded source/configuration/dependencies. CI uses synthetic data only.

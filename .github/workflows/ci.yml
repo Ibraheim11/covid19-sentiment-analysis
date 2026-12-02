@@ -46,3 +46,12 @@ jobs:
           TF_NUM_INTRAOP_THREADS: '1'
           OMP_NUM_THREADS: '1'
           TF_CPP_MIN_LOG_LEVEL: '2'
+      - run: python -m pytest tests/test_m5_runtime.py -q
+        env:
+          RUN_RNN_TESTS: '1'
+          PYTHONHASHSEED: '42'
+          CUDA_VISIBLE_DEVICES: '-1'
+          TF_NUM_INTEROP_THREADS: '1'
+          TF_NUM_INTRAOP_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          TF_CPP_MIN_LOG_LEVEL: '2'

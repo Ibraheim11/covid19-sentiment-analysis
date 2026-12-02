@@ -1,0 +1,17 @@
+{
+  "focused_recurrent": {
+    "passed": 21,
+    "seconds": 88.19,
+    "command": "RUN_RNN_TESTS=1 python -m pytest tests/test_training.py tests/test_m4_runtime.py tests/test_m5_runtime.py tests/test_bundles.py -q --basetemp=.runtime/m5-resume-tests-20261203 -p no:cacheprovider"
+  },
+  "foundation": {
+    "passed": 117,
+    "deselected": 14,
+    "seconds": 4.23,
+    "command": "python -m pytest -m 'not compatibility' -q --basetemp=.runtime/m5-foundation-20261203 -p no:cacheprovider"
+  },
+  "compileall": "PASS",
+  "project_check": "PASS",
+  "initial_attempt": "10 passed; 11 setup errors from inaccessible historical pytest temp directory; fresh workspace basetemp resolved without altering code",
+  "warnings": "247 Keras/NumPy __array__ copy-keyword deprecations; no test failure"
+}
