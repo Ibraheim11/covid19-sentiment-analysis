@@ -1,0 +1,5 @@
+# Canonical generated evidence and source hashes must survive Windows checkout.
+*.json text eol=lf
+*.jsonl text eol=lf
+*.ipynb text eol=lf
+*.py text eol=lf
