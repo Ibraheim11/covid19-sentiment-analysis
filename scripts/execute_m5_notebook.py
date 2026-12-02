@@ -20,7 +20,7 @@ def execute():
 
 Execution mode: **verified loaded artifacts**. The separate CPU runner fits every frozen training row and selects the earliest strictly best validation macro F1 checkpoint. No test partition is evaluated. Shared M3 vocabulary, labels, length 28 and splits remain unchanged; no TF-IDF is used.
 
-Embedding(20,000,128, mask_zero=True) أ¢â€ â€™ Bidirectional(LSTM(64), concat) أ¢â€ â€™ Dropout(0.3) أ¢â€ â€™ Dense(64, ReLU) أ¢â€ â€™ Dropout(0.3) أ¢â€ â€™ Dense(3, softmax). Adam 0.001, sparse categorical crossentropy, batch 64, seed 42, maximum 10 epochs and patience 2 after at least five completed epochs follow the approved protocol. Selected epoch and completed epochs are reported separately.'''),
+Embedding(20,000,128, mask_zero=True) -> Bidirectional(LSTM(64), concat) -> Dropout(0.3) -> Dense(64, ReLU) -> Dropout(0.3) -> Dense(3, softmax). Adam 0.001, sparse categorical crossentropy, batch 64, seed 42, maximum 10 epochs and patience 2 after at least five completed epochs follow the approved protocol. Selected epoch and completed epochs are reported separately.'''),
     ('code', '''bilstm_acceptance=json.loads((ROOT/'reports/manifests/m5/acceptance.json').read_text())
 bilstm_run=ROOT/bilstm_acceptance['run_relative_path']
 assert sha256(bilstm_run/'artifact_manifest.json')==bilstm_acceptance['run_artifact_manifest_sha256']
