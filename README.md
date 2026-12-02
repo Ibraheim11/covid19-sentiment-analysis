@@ -159,10 +159,16 @@ Ignore raw/processed data, assignment PDF, credentials/local settings, model wei
 
 Future large models belong in a trusted, checksum-verified permission-appropriate archive/release rather than direct Git commits. Raw data or model publication requires the appropriate rights and explicit action authorization. Pickles must be trusted project-generated artifacts; never load arbitrary uploaded bundles. Final submission must remain runnable with separately supplied verified weights and honest run provenance.
 
-**Stop after M5. Do not merge its PR or start M6 without explicit human approval.**
+**Stop after M6. Do not merge its PR or start M7 without explicit human approval.**
 
 ## M5 BiLSTM training and verified artifacts
 
 The [M5 report](docs/m5_acceptance_report.md) and [acceptance record](reports/manifests/m5/acceptance.json) document the genuine full CPU run on the unchanged M3 splits. The executed notebook Part 6 loads verified artifacts without retraining, shows actual validation metrics and learning curves, and answers the LSTM theory questions. Neither test partition has been evaluated.
 
 The local ignored `saved_models/lstm_model.keras` is bound to the extended [bundle manifest](saved_models/artifact_manifest.json); accepted RNN and shared M3 payloads remain unchanged. Weights and datasets were not uploaded. Use only separately supplied trusted payloads whose hashes match the manifests. Commands: `python -m scripts.train_bilstm integrity`, `python -m scripts.verify_bilstm_artifacts`, `python -m scripts.execute_m5_notebook`. Full training has already completed and should not be repeated; checkpoint resume requires the identical recorded source/configuration/dependencies. CI uses synthetic data only.
+
+## M6 DistilBERT: verified implementation, external training pending
+
+The [M6 report](docs/m6_acceptance_report.md) records **WARN**: the raw-text transformer runner, frozen train/validation transfer, safe exports/CPU acceptance and synthetic recovery tests are implemented, but full GPU fine-tuning is pending an authorized runtime and destination-specific data-use permission. No pretrained model, private data or full CPU training was silently substituted. Accepted recurrent artifacts remain intact; DistilBERT metrics and final three-model plots remain unavailable.
+
+Open [the GPU notebook](notebooks/m6_distilbert_gpu.ipynb) in an authorized private Colab GPU session, upload the ignored `.runtime/m6-transfer-v2.zip` only after destination approval, choose approved durable Drive storage and run its verification/smoke/full-training cells. Resume uses the same transfer/run directory and `RESUME=True`. Download the selected-model export archive and retain its trusted SHA-256 receipt for local offline CPU acceptance. [Transfer hashes](reports/manifests/m6/transfer.json) and exact instructions are in the report. The academic notebook Part 7 executes available evidence and all theory answers while clearly marking real fine-tuning as pending. Neither held-out partition has been evaluated.

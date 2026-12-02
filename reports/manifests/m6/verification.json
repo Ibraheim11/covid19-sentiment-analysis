@@ -1,0 +1,26 @@
+{
+  "actual_full_training_completed": false,
+  "actual_trained_model_cpu_acceptance": "pending",
+  "commands": [
+    "python -m scripts.train_distilbert integrity",
+    "python -m scripts.train_distilbert preflight",
+    "python -m scripts.train_distilbert smoke --run-dir .runtime/m6-smoke-final",
+    "RUN_TRANSFORMER_TESTS=1 python -m pytest tests/test_transformer_inputs.py tests/test_m6_runtime.py -q --basetemp=.runtime/m6-tests-review -p no:cacheprovider",
+    "python -m pytest -m 'not compatibility' -q --basetemp=.runtime/m6-foundation -p no:cacheprovider",
+    "python -m scripts.train_distilbert prepare",
+    "python -m scripts.build_m6_notebooks"
+  ],
+  "compileall": "PASS",
+  "focused_seconds": 7.11,
+  "focused_tests_passed": 7,
+  "lightweight_deselected": 17,
+  "lightweight_seconds": 5.54,
+  "lightweight_tests_passed": 121,
+  "notebook_privacy": "PASS_aggregate_and_synthetic",
+  "original_m3_m4_m5_integrity": "PASS",
+  "pip_check": "PASS",
+  "raw_text_equal_rows": 36773,
+  "status": "PASS_implementation_WARN_full_training_pending",
+  "transfer_archive_files": 33,
+  "transfer_uploaded": false
+}
