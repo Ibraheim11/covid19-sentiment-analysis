@@ -118,10 +118,18 @@ def load_checkpoint(run_dir,identity):
 
 
 def fit_recurrent(inputs,run_dir,*,evidence_mode='final_training',runtime='external_gpu',batch_size=64,
-                  fallback_reason=None,resume=False,maximum_epochs=10):
+                  fallback_reason=None,resume=False,maximum_epochs=10,model_id='rnn'):
     """No test tensors/labels are accepted. Final data coverage cannot be reduced."""
     import tensorflow as tf
     import psutil
+    if model_id not in ('rnn','bilstm'):
+        raise ValueError('Unknown recurrent model')
+    factory=build_simple_rnn
+    export_name='rnn_model.keras'
+    if model_id=='bilstm':
+        from src.models.bilstm import build_bilstm
+        factory=build_bilstm
+        export_name='lstm_model.keras'
     if evidence_mode not in ('smoke','final_training') or runtime not in ('local_cpu','external_gpu'):
         raise ValueError('Unknown evidence mode/runtime')
     if batch_size not in (32,64) or (batch_size==32 and not fallback_reason):
@@ -139,7 +147,7 @@ def fit_recurrent(inputs,run_dir,*,evidence_mode='final_training',runtime='exter
         raise RuntimeError('External GPU runtime unavailable; no CPU substitution authorized')
     run_dir=Path(run_dir)
     code_root=Path(__file__).resolve().parents[2]
-    identity=dict(schema_version=1,model_id='rnn',evidence_mode=evidence_mode,runtime=runtime,seed=42,
+    identity=dict(schema_version=1,model_id=model_id,evidence_mode=evidence_mode,runtime=runtime,seed=42,
                   batch_size=batch_size,fallback_reason=fallback_reason,maximum_epochs=maximum_epochs,minimum_epochs=5,
                   patience=2,selection='full_validation_macro_f1_strict_improvement_earliest_tie',
                   optimizer='Adam',learning_rate=.001,loss='sparse_categorical_crossentropy',label_order=list(LABELS),
@@ -148,6 +156,10 @@ def fit_recurrent(inputs,run_dir,*,evidence_mode='final_training',runtime='exter
                   training_id_hash=canonical_digest(inputs.train_ids),validation_id_hash=canonical_digest(inputs.validation_ids),
                   dependencies={p:importlib.metadata.version(p) for p in ('tensorflow','keras','numpy','scikit-learn')},
                   code_sha256={p:sha256(code_root/p) for p in ('src/models/rnn.py','src/training/recurrent.py','src/training/protocol.py','src/training/inputs.py')})
+    if model_id=='bilstm':
+        identity['code_sha256']['src/models/bilstm.py']=sha256(code_root/'src/models/bilstm.py')
+        identity['architecture']={'kind':'bidirectional_lstm','merge_mode':'concat','return_sequences':False,
+                                  'lstm_dropout':0,'lstm_recurrent_dropout':0,'dropout_layers':2}
     identity['source_git_commit']=subprocess.check_output(['git','rev-parse','HEAD'],cwd=code_root,text=True).strip()
     identity['source_worktree_dirty']=bool(subprocess.check_output(['git','status','--porcelain','--untracked-files=no'],cwd=code_root,text=True).strip())
     # Private sample IDs stay in the input manifest; public identity retains digests.
@@ -165,7 +177,7 @@ def fit_recurrent(inputs,run_dir,*,evidence_mode='final_training',runtime='exter
         # Prove persistent output write/readback before starting. Destination approval is a CLI prerequisite.
         if json.loads((run_dir/'run_config.json').read_text())!=identity:
             raise ValueError('Durable output readback failed')
-        model=build_simple_rnn()
+        model=factory()
         state=SelectionState(maximum_epochs=maximum_epochs)
         history=[]
         summary=[]; model.summary(print_fn=summary.append)
@@ -219,7 +231,7 @@ def fit_recurrent(inputs,run_dir,*,evidence_mode='final_training',runtime='exter
             raise ValueError('Restored selected checkpoint score differs')
         probe=np.zeros((3,28),dtype='int32');probe[0,:3]=[1,2,3];probe[1,:2]=[4,5];probe[2,0]=1
         expected=validate_probabilities(best_model(probe,training=False).numpy())
-        export=run_dir/'rnn_model.keras'
+        export=run_dir/export_name
         best_model.save(export)
         digest=sha256(export)
         with tf.device('/CPU:0'):
@@ -227,7 +239,7 @@ def fit_recurrent(inputs,run_dir,*,evidence_mode='final_training',runtime='exter
             actual=validate_probabilities(restored(probe,training=False).numpy())
         np.testing.assert_allclose(expected,actual,atol=1e-5,rtol=1e-4)
         peak=max(peak,psutil.Process().memory_info().rss)
-        result=dict(schema_version=1,model_id='rnn',evidence_mode=evidence_mode,status='complete',
+        result=dict(schema_version=1,model_id=model_id,evidence_mode=evidence_mode,status='complete',
                     completed_epochs=state.completed_epochs,selected_epoch=state.selected_epoch,parameter_count=model.count_params(),
                     validation_metrics=selected_metrics,training_sample_count=len(inputs.train_x),validation_sample_count=len(inputs.validation_x),
                     config_sha256=canonical_digest(identity),model_sha256=digest,
@@ -242,7 +254,7 @@ def fit_recurrent(inputs,run_dir,*,evidence_mode='final_training',runtime='exter
         atomic_json(run_dir/'validation_metrics.json',selected_metrics)
         atomic_json(run_dir/'model_metadata.json',result)
         files={p.name:dict(bytes=p.stat().st_size,sha256=sha256(p)) for p in run_dir.iterdir() if p.is_file() and p.name not in ('artifact_manifest.json','status.json')}
-        atomic_json(run_dir/'artifact_manifest.json',dict(schema_version=1,model_id='rnn',evidence_mode=evidence_mode,
+        atomic_json(run_dir/'artifact_manifest.json',dict(schema_version=1,model_id=model_id,evidence_mode=evidence_mode,
                     complete=True,freeze_digest=None,config_sha256=canonical_digest(identity),label_order=list(LABELS),files=files))
         atomic_json(run_dir/'status.json',dict(status='complete',evidence_mode=evidence_mode,completed_epochs=state.completed_epochs,selected_epoch=state.selected_epoch))
         return result

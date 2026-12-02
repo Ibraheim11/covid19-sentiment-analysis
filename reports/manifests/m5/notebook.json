@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "code_cells": 13,
+  "total_cells": 27,
+  "execution_counts_sequential": true,
+  "errors": 0,
+  "mode": "m5_verified_loaded_artifacts",
+  "notebook_sha256": "fc40d1b0450ab16e47800679f596a40f2444666630357ef433020f98e15706f9",
+  "privacy": "Aggregate real-data evidence and synthetic examples only; no private absolute paths in textual outputs."
+}

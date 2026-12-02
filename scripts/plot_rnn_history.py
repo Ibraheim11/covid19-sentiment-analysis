@@ -6,7 +6,7 @@ from src.config import PROJECT_ROOT
 from src.training.inputs import sha256
 
 
-def create_curves(run_dir,output):
+def create_curves(run_dir,output,model_name='Simple RNN',prefix='rnn'):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
@@ -22,9 +22,9 @@ def create_curves(run_dir,output):
     epochs=[h['epoch'] for h in history]
     paths=[]
     for stem,title,keys,ylabel in [
-        ('rnn_accuracy','Simple RNN: training and validation accuracy',['training_accuracy','validation_accuracy'],'Accuracy'),
-        ('rnn_loss','Simple RNN: training and validation loss',['training_loss','validation_loss'],'Cross-entropy loss'),
-        ('rnn_macro_f1','Simple RNN: full-validation macro F1',['validation_macro_f1'],'Macro F1')]:
+        (prefix+'_accuracy',model_name+': training and validation accuracy',['training_accuracy','validation_accuracy'],'Accuracy'),
+        (prefix+'_loss',model_name+': training and validation loss',['training_loss','validation_loss'],'Cross-entropy loss'),
+        (prefix+'_macro_f1',model_name+': full-validation macro F1',['validation_macro_f1'],'Macro F1')]:
         fig,ax=plt.subplots(figsize=(8,4.5),layout='constrained')
         for key in keys:
             ax.plot(epochs,[h[key] for h in history],marker='o',label=key.replace('_',' ').capitalize())
