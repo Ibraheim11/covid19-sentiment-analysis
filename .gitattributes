@@ -3,3 +3,5 @@
 *.jsonl text eol=lf
 *.ipynb text eol=lf
 *.py text eol=lf
+# Preserve the hash-bound verbatim Keras summary, including its final blank line.
+**/model_summary.txt -text whitespace=cr-at-eol,-blank-at-eof
