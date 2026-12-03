@@ -20,6 +20,8 @@ The M6 user instruction accepts M5 and authorizes normal PR #5 merge only at ver
 
 ## Accepted engineering planning baseline
 
+The M7 user instruction accepts M6 and authorizes normal PR #6 merge only at verified head 5f8355f4cff5eef87bf8679ebf91ae0b5b98969f after successful exact-head CI/repository checks, safe main synchronization and feature/m7-model-evaluation. M7 authorizes a non-circular immutable freeze before test exposure, sequential offline CPU evaluation of the three accepted models, genuine metrics/coverage/figures, validation-based default selection, CPU latency/size measurements, executed academic notebook, focused tests, README/one report and commit/push/PR. The user explicitly confirmed retaining rejection of the two external cleaned-empty recurrent inputs, with 3,796/3,798 recurrent predictions and conditional/incomplete external metrics; DistilBERT uses all 3,798. No retraining, fitting, resplitting, test-driven tuning, model/config changes, data/weight upload, M7 merge, Streamlit implementation or M8 work. This supersedes historical milestone-only restrictions.
+
 - DEC-001: covid19-sentiment-analysis identity.
 - DEC-002: initial local Python 3.11.18, subject to actual M1 compatibility.
 - DEC-003: implement the academically optional Simple RNN.
