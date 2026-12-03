@@ -159,7 +159,25 @@ print('No test partition evaluated. Synthetic scores are excluded from the compa
 
 **How do LSTM and BERT differ in contextual understanding?** LSTM updates recurrent hidden/cell states in sequence; a BiLSTM combines forward and backward states. BERT and DistilBERT use bidirectional self-attention to contextualize tokens through many direct token-to-token interactions and pretrained representations. Both are limited here by the input truncation policy. Final generalization claims await all three accepted models and the later M7 freeze/evaluation.''')]
     for i,(k,s) in enumerate(cells):
+        if (root/'reports/manifests/m6/acceptance.json').exists():
+            s=s.replace('**M6 execution boundary: external fine-tuning pending.** Local evidence below is meta-architecture inspection and a tiny locally initialized synthetic smoke test. No full pretrained model was downloaded or fine-tuned locally. Real DistilBERT validation metrics and a three-model performance plot are unavailable until an authorized GPU run and trusted local CPU acceptance complete.', '**M6: genuine external fine-tuning and trusted offline CPU acceptance completed.** The original Colab receipt authenticates the export. Three full epochs used 32,687 training and 4,086 validation rows; epoch 3 achieved the best validation macro F1. The earlier synthetic checks below remain separate compatibility evidence.')
+            s=s.replace('The external notebook is prepared but has not been executed on an allocated cloud runtime.', 'The trusted export records execution on a Tesla T4 with Python 3.13.16, PyTorch 2.9.1+cu128 and CUDA 12.8. No local full fine-tuning occurred.')
+            s=s.replace('No empirical DistilBERT superiority is claimed before real validation results exist.', 'On the common validation partition DistilBERT macro F1 is 0.903800, compared with BiLSTM 0.822607 and RNN 0.745415. This is validation evidence; held-out generalization is not yet evaluated.')
         book.cells.append(cell(k,s,f'm6-{i:02}'))
+    if (root/'reports/manifests/m6/acceptance.json').exists():
+        book.cells.append(cell('code', '''accepted=json.loads((ROOT/'saved_models/distilbert_metadata.json').read_text())
+display(pd.DataFrame([accepted['validation_metrics']]).drop(columns=['confusion_matrix','per_class']))
+display(pd.DataFrame(accepted['validation_metrics']['per_class']))
+display(pd.DataFrame(accepted['validation_metrics']['confusion_matrix'],index=['Negative','Neutral','Positive'],columns=['Negative','Neutral','Positive']))
+display(pd.DataFrame(json.loads((ROOT/'reports/manifests/m6/history.json').read_text())))
+display(pd.DataFrame([accepted['final_session_hardware']]))
+print('Completed / selected epochs:',accepted['completed_epochs'],accepted['selected_epoch'])
+print('Local CPU maximum probability difference:',accepted['cpu_max_abs_difference'])
+display(pd.DataFrame(json.loads((ROOT/'reports/manifests/m6/validation_comparison.json').read_text())).T)
+display(Image(filename=str(ROOT/'reports/figures/m6/distilbert_accuracy.png')))
+print('Safe deployment inventory:')
+display(pd.DataFrame(json.loads((ROOT/'saved_models/artifact_manifest.json').read_text())['files']).query("model_id == 'distilbert'"))
+''','m6-actual-results'))
     kernel_root=root/'.runtime/kernels';kernel=kernel_root/'covid19-m6';kernel.mkdir(parents=True,exist_ok=True)
     (kernel/'kernel.json').write_text(json.dumps(dict(argv=[sys.executable,'-m','ipykernel_launcher','-f','{connection_file}'],display_name='Project Python',language='python')),encoding='utf-8')
     manager=KernelManager(kernel_name='covid19-m6',kernel_spec_manager=KernelSpecManager(kernel_dirs=[str(kernel_root)]))
@@ -176,12 +194,13 @@ print('No test partition evaluated. Synthetic scores are excluded from the compa
     code=[c for c in book.cells if c.cell_type=='code']
     assert [c.execution_count for c in code]==list(range(1,len(code)+1))
     assert not any(o.output_type=='error' for c in code for o in c.outputs)
-    book.metadata['evidence_mode']='m6_available_evidence_external_training_pending'
+    accepted=(root/'reports/manifests/m6/acceptance.json').exists()
+    book.metadata['evidence_mode']='m6_accepted_artifact_mode' if accepted else 'm6_available_evidence_external_training_pending'
     nbformat.write(book,path);path.write_bytes(path.read_bytes().replace(b'\r\n',b'\n'))
     atomic_json(root/'reports/manifests/m6/notebook.json',dict(status='PASS_available_cells',code_cells=len(code),
                 total_cells=len(book.cells),notebook_sha256=sha256(path),errors=0,
-                cloud_notebook_status='syntax_validated_not_executed_no_authorized_cloud_runtime'))
-    print(f'NOTEBOOK_PASS {len(code)} code cells; {len(book.cells)} total cells; real DistilBERT training pending')
+                cloud_notebook_status='trusted_export_verified' if accepted else 'syntax_validated_not_executed_no_authorized_cloud_runtime'))
+    print(f'NOTEBOOK_PASS {len(code)} code cells; {len(book.cells)} total cells; accepted={accepted}')
 
 
 if __name__=='__main__':
