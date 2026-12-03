@@ -5,3 +5,5 @@
 *.py text eol=lf
 # Preserve the hash-bound verbatim Keras summary, including its final blank line.
 **/model_summary.txt -text whitespace=cr-at-eol,-blank-at-eof
+# Preserve the receipt-bound pretrained vocabulary bytes on every platform.
+saved_models/bert_sentiment_model/vocab.txt -text

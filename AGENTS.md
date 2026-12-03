@@ -16,6 +16,8 @@ The M5 user instruction accepts M4 and authorizes normal PR #4 merge at verified
 
 PDF rendered-page review remains unavailable and mapping entries after page2's heading are unrecovered. The exact collapse is explicit project instruction: Extremely Negative/Negative -> Negative; Neutral -> Neutral; Positive/Extremely Positive -> Positive. Do not invent academic source content or claim rendered verification.
 
+The M6 user instruction accepts M5 and authorizes normal PR #5 merge only at verified head f4621834968b94427b8a20ef2135cd25333539c9 after successful exact-head CI and repository checks, safe main synchronization and feature/m6-distilbert. It authorizes the pinned full-backbone DistilBERT implementation, bounded local synthetic/compatibility tests, private train/validation-only transfer preparation, runnable external GPU notebook, trusted CPU acceptance, academic Part 7, tests/CI, README/one report and commit/push/PR. Full fitting is three epochs, AdamW 2e-5, weight decay 0.01, effective batch 16, raw text/max length 128 and full validation macro F1 selection. No full local CPU fine-tuning is authorized. Cloud data upload requires explicit destination-specific authorization; absent an authorized GPU runtime, finish verified implementation and return WARN for pending full training. Preserve M3/M4/M5 payloads; no held-out evaluation, M6 merge or M7 work. This supersedes previous milestone-only scope restrictions.
+
 ## Accepted engineering planning baseline
 
 - DEC-001: covid19-sentiment-analysis identity.

@@ -1,0 +1,1 @@
+{"available_ram_mib":10194.34375,"cuda_available":true,"cuda_version":"12.8","dependencies":{"numpy":"2.2.6","safetensors":"0.8.0","scikit-learn":"1.9.1","tokenizers":"0.22.2","transformers":"4.57.6"},"disk_free_gib":101.61970138549805,"gpu":"Tesla T4","os":"Linux","python":"3.13.16","torch":"2.9.1+cu128"}

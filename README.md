@@ -159,10 +159,18 @@ Ignore raw/processed data, assignment PDF, credentials/local settings, model wei
 
 Future large models belong in a trusted, checksum-verified permission-appropriate archive/release rather than direct Git commits. Raw data or model publication requires the appropriate rights and explicit action authorization. Pickles must be trusted project-generated artifacts; never load arbitrary uploaded bundles. Final submission must remain runnable with separately supplied verified weights and honest run provenance.
 
-**Stop after M5. Do not merge its PR or start M6 without explicit human approval.**
+**Stop after M6. Do not merge its PR or start M7 without explicit human approval.**
 
 ## M5 BiLSTM training and verified artifacts
 
 The [M5 report](docs/m5_acceptance_report.md) and [acceptance record](reports/manifests/m5/acceptance.json) document the genuine full CPU run on the unchanged M3 splits. The executed notebook Part 6 loads verified artifacts without retraining, shows actual validation metrics and learning curves, and answers the LSTM theory questions. Neither test partition has been evaluated.
 
 The local ignored `saved_models/lstm_model.keras` is bound to the extended [bundle manifest](saved_models/artifact_manifest.json); accepted RNN and shared M3 payloads remain unchanged. Weights and datasets were not uploaded. Use only separately supplied trusted payloads whose hashes match the manifests. Commands: `python -m scripts.train_bilstm integrity`, `python -m scripts.verify_bilstm_artifacts`, `python -m scripts.execute_m5_notebook`. Full training has already completed and should not be repeated; checkpoint resume requires the identical recorded source/configuration/dependencies. CI uses synthetic data only.
+
+## M6 DistilBERT: accepted trained artifacts
+
+The [M6 report](docs/m6_acceptance_report.md) records genuine three-epoch Colab Tesla T4 fine-tuning on all 32,687 training and 4,086 validation rows. The original export receipt and full inventory passed verification before trusted offline CPU acceptance. Epoch 3 was selected: validation accuracy **0.912628**, macro F1 **0.903800**, compared with BiLSTM **0.822607** and RNN **0.745415**. These are validation results; neither held-out partition has been evaluated.
+
+The accepted safe model/tokenizer reside locally in `saved_models/bert_sentiment_model/`; large weights and private data remain excluded from Git. Offline CPU reference probability difference is **3.03e-9**. The executed [academic notebook](notebooks/sentiment_analysis.ipynb) includes actual history, metrics, theory, curves and artifact evidence. [Deployment inventory](reports/manifests/m6/deployment.json), [receipt](reports/manifests/m6/export_receipt.json) and [comparison](reports/manifests/m6/validation_comparison.json) provide reproducible evidence. Colab dependency repairs are documented separately as user-provided testimony in the report. No local retraining or dependency reinstall occurred.
+
+Stop after M6: PR #6 review/merge and M7 require the applicable explicit human authorization.
