@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "m7_files": 62,
+  "m7_sha256": "85e288c7637b0215c3eedc15e365be09eefa599f772611ee6b92bacadc1dffe5",
+  "accepted_preservation_sha256": "eb47d6c0129ca01bb82cb98bf9126b8c9f87ed3db6c039eeeea2fc789a09d354",
+  "originals_and_frozen_m3": true,
+  "accepted_models_and_training_payloads": true,
+  "test_labels_parsed": false
+}

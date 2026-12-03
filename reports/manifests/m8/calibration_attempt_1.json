@@ -1,0 +1,1 @@
+{"correction":"Use an exactly 10,000-character synthetic probe; no model or preprocessing change.","model":"rnn","reason":"Initial synthetic stress probe was 11,250 characters, so the input validator correctly rejected it; worker was reaped.","status":"failed_input_fixture"}

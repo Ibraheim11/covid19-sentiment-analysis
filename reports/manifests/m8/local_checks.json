@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "focused": {
+    "passed": 30,
+    "command": "python -m pytest tests/test_inference.py tests/test_worker.py tests/test_app.py -q --basetemp=.runtime/m8-resume-tests"
+  },
+  "regression": {
+    "passed": 167,
+    "deselected": 18,
+    "command": "python -m pytest -m 'not compatibility' -q --basetemp=.runtime/m8-regression -o cache_dir=.runtime/m8-pytest-cache"
+  },
+  "compileall": "PASS",
+  "sources": "3/3 SHA-256 and size PASS",
+  "visual_acceptance": "PENDING",
+  "screenshots": []
+}
