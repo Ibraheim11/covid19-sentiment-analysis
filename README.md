@@ -159,7 +159,7 @@ Ignore raw/processed data, assignment PDF, credentials/local settings, model wei
 
 Future large models belong in a trusted, checksum-verified permission-appropriate archive/release rather than direct Git commits. Raw data or model publication requires the appropriate rights and explicit action authorization. Pickles must be trusted project-generated artifacts; never load arbitrary uploaded bundles. Final submission must remain runnable with separately supplied verified weights and honest run provenance.
 
-**Stop after M6. Do not merge its PR or start M7 without explicit human approval.**
+**Stop after M7. Do not merge its PR or start M8 without explicit human approval.**
 
 ## M5 BiLSTM training and verified artifacts
 
@@ -173,4 +173,18 @@ The [M6 report](docs/m6_acceptance_report.md) records genuine three-epoch Colab 
 
 The accepted safe model/tokenizer reside locally in `saved_models/bert_sentiment_model/`; large weights and private data remain excluded from Git. Offline CPU reference probability difference is **3.03e-9**. The executed [academic notebook](notebooks/sentiment_analysis.ipynb) includes actual history, metrics, theory, curves and artifact evidence. [Deployment inventory](reports/manifests/m6/deployment.json), [receipt](reports/manifests/m6/export_receipt.json) and [comparison](reports/manifests/m6/validation_comparison.json) provide reproducible evidence. Colab dependency repairs are documented separately as user-provided testimony in the report. No local retraining or dependency reinstall occurred.
 
-Stop after M6: PR #6 review/merge and M7 require the applicable explicit human authorization.
+M6 integration was subsequently authorized and completed in M7; its historical implementation/evidence is preserved.
+
+## M7 frozen evaluation
+
+The [M7 report](docs/m7_acceptance_report.md), [non-circular freeze](reports/evaluation/m7/freeze_manifest.json) and [comparison CSV](reports/evaluation/m7/model_comparison.csv) record genuine first evaluation of all three accepted models. All 23,649 model/record combinations are accounted for: 23,645 valid predictions and four explicit recurrent cleaned-empty failures. The user confirmed retaining rejection; recurrent external scores are conditional on 3,796/3,798 records and the complete recurrent external benchmark remains incomplete. DistilBERT and all internal tests have complete coverage.
+
+| Model | Internal macro F1 | External macro F1 | External coverage |
+|---|---:|---:|---:|
+| rnn | 0.741401 | 0.733774 (conditional) | 3,796/3,798 |
+| bilstm | 0.813889 | 0.811531 (conditional) | 3,796/3,798 |
+| distilbert | 0.900943 | 0.895440 | 3,798/3,798 |
+
+**DistilBERT is the deployment default selected using validation macro F1 before test exposure.** Test outcomes do not change selection. The executed [notebook](notebooks/sentiment_analysis.ipynb) includes actual metrics, classification reports, six confusion matrices, comparison figures, Neutral-class error analysis, latency, size and saved-artifact evidence. [Summary](reports/evaluation/m7/summary.json) indexes the genuine aggregates; [final artifact inventory](reports/evaluation/m7/final_artifact_manifest.json) binds the freeze while preserving the accepted M6 inventory.
+
+Evaluation used separate sequential offline CPU processes with trusted artifacts, no gradients, fixed preprocessing/tokenizers and bounded batches. `scripts/evaluate_models.py` owns freeze/evaluation contracts; first-result files are preserved locally. Do not retrain, retune or repeat held-out inference to improve scores. `scripts/summarize_m7.py` and `scripts/execute_m7_notebook.py` load preserved evidence; they do not run held-out inference. Private predictions, datasets, weights and archives stay excluded from Git. No Streamlit deployment is claimed. Stop after M7; M8 and M7 PR merge require explicit authorization.

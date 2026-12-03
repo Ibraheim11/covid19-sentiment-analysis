@@ -20,7 +20,7 @@ jobs:
           cache-dependency-path: requirements-transformer-ci.txt
       - run: python -m pip install -r requirements-transformer-ci.txt
       - run: python -m pip check
-      - run: python -m pytest tests/test_transformer_inputs.py tests/test_m6_runtime.py -q
+      - run: python -m pytest tests/test_transformer_inputs.py tests/test_m6_runtime.py tests/test_evaluation_runtime.py -q
         env:
           RUN_TRANSFORMER_TESTS: '1'
           USE_TF: '0'
