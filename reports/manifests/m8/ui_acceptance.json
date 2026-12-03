@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "method": "Streamlit AppTest with genuine saved models",
+  "predictions": [
+    {
+      "schema_version": 1,
+      "model_id": "distilbert",
+      "bundle_id": "3f2a9f2aea39cc7016729c50656a4f1b2554f25528497d7bce02181cdb5417ab",
+      "predicted_class": "Positive",
+      "confidence": 0.9988054824360063,
+      "probabilities": {
+        "Negative": 0.0006608686303511418,
+        "Neutral": 0.0005336489336425244,
+        "Positive": 0.9988054824360063
+      },
+      "inference_ms": 99.57509999981085,
+      "request_ms": 6504.082200000084,
+      "load_ms": 6243.05430000004,
+      "worker_peak_rss_mib": 567.1875,
+      "warning_codes": [
+        "uncalibrated_confidence"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "model_id": "rnn",
+      "bundle_id": "3f2a9f2aea39cc7016729c50656a4f1b2554f25528497d7bce02181cdb5417ab",
+      "predicted_class": "Positive",
+      "confidence": 0.9768959879875183,
+      "probabilities": {
+        "Negative": 0.012633420526981354,
+        "Neutral": 0.01047054398804903,
+        "Positive": 0.9768959879875183
+      },
+      "inference_ms": 485.21759999994174,
+      "request_ms": 11000.160199999982,
+      "load_ms": 10292.451999999912,
+      "worker_peak_rss_mib": 761.11328125,
+      "warning_codes": [
+        "uncalibrated_confidence"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "model_id": "bilstm",
+      "bundle_id": "3f2a9f2aea39cc7016729c50656a4f1b2554f25528497d7bce02181cdb5417ab",
+      "predicted_class": "Positive",
+      "confidence": 0.9991058707237244,
+      "probabilities": {
+        "Negative": 0.0004200627445243299,
+        "Neutral": 0.00047408416867256165,
+        "Positive": 0.9991058707237244
+      },
+      "inference_ms": 559.0392999999949,
+      "request_ms": 9560.284299999921,
+      "load_ms": 8785.402200000135,
+      "worker_peak_rss_mib": 760.390625,
+      "warning_codes": [
+        "uncalibrated_confidence"
+      ]
+    }
+  ],
+  "blank_error": true,
+  "cleaned_empty_error": true,
+  "stale_result_cleared": true,
+  "all_pages": true,
+  "external_coverage_warning": true,
+  "health_status": 200,
+  "visual_acceptance": "PENDING: no screenshots or viewport rendering claimed"
+}
