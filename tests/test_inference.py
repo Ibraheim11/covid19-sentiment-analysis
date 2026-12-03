@@ -86,3 +86,20 @@ def test_labels_and_dependency_mismatch_are_safe(monkeypatch):
     monkeypatch.setattr(inference.importlib.metadata,'version',lambda name:'wrong-version')
     with pytest.raises(InferenceError) as e:inference.verify_dependencies('rnn')
     assert e.value.error_code=='artifact_config'
+
+
+def test_public_csv_allows_only_pinned_checkout_bytes(tmp_path,monkeypatch):
+    import hashlib
+    import json
+    from src import app_data
+    name='reports/comparison.csv'
+    lf=b'a,b\n1,2\n';crlf=lf.replace(b'\n',b'\r\n')
+    index={name:[hashlib.sha256(raw).hexdigest() for raw in [lf,crlf]]}
+    config=tmp_path/'configs/app_evidence.json';config.parent.mkdir();config.write_text(json.dumps(index))
+    monkeypatch.setattr(app_data,'ASSETS_SHA256',hashlib.sha256(config.read_bytes()).hexdigest())
+    target=tmp_path/name;target.parent.mkdir();
+    for raw in [lf,crlf]:
+        target.write_bytes(raw)
+        assert app_data.verified_asset(name,tmp_path)==target
+    target.write_bytes(b'a,b\n1,3\n')
+    with pytest.raises(InferenceError):app_data.verified_asset(name,tmp_path)

@@ -16,7 +16,7 @@ EXAMPLES={
     'Negative':'I am angry and worried about the empty shelves and the rising food prices.',
     'Neutral':'The supermarket opens at nine tomorrow and closes at six.',
 }
-ASSETS_SHA256='2bf488268dbbe94c1b90461d7f1dd7f408ca5063a9eaeb35675aeb75fd2a4412'
+ASSETS_SHA256='57f8c699271225e02e467cb639773693f2ea17585787c8652659a2ca6399598a'
 
 
 def input_fingerprint(text,model_id):
@@ -51,4 +51,8 @@ def verified_asset(name,root=PROJECT_ROOT):
     index=trusted_json(root/'configs/app_evidence.json',ASSETS_SHA256)
     if name not in index:
         raise InferenceError('artifact_corrupt')
-    return verified_figure(dict(path=name,sha256=index[name]),root)
+    digests=index[name] if isinstance(index[name],list) else [index[name]]
+    path=root/name
+    if not path.resolve().is_relative_to(root.resolve()) or path.is_symlink() or not path.exists() or file_digest(path) not in digests:
+        raise InferenceError('artifact_corrupt')
+    return path

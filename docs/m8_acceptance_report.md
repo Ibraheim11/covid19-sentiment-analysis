@@ -48,6 +48,10 @@ Start the existing environment with `python -m streamlit run app.py`; open `http
 
 Record browser/version, viewport sizes, date, observed results and any layout defect. Do not claim completion from CSS or AppTest. When screenshots are supplied, review them and append their actual hashes/results to M8 evidence and notebook; execute the notebook again if its evidence content changes.
 
+## CI checkout correction
+
+The first PR CI run passed foundation but found the comparison CSV pinned to Windows CRLF bytes while Git stores LF. The app asset allowlist now pins both exact known CSV representations; arbitrary content still fails integrity. No M7 file was changed. A focused tamper/checkout test was added and all **31 focused tests passed** after the correction. Genuine-model evidence and notebook remain valid because inference and their inputs were unchanged. Final exact-head CI is recorded on PR #8.
+
 ## Delivery boundary
 
 M8 remains WARN until required visual evidence is reviewed. The PR must clearly carry that limitation and remain unmerged. M7's accepted WARN for conditional external recurrent coverage and the original PDF visual provenance limitation remain unchanged. M9 readiness is conditional on M8 visual closure and explicit next-milestone approval. No model/data publication or hosting is authorized.
