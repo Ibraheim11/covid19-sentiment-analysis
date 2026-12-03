@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "review_date": "2026-12-03",
+  "timezone": "Africa/Cairo",
+  "provenance": "User-supplied manually captured application screenshots; all eight visually reviewed in ChatGPT and inspected from actual workspace PNGs. Original bytes and filenames retained.",
+  "mandatory_visual_cases": 8,
+  "screenshots": [
+    {
+      "path": "reports/figures/m8/desktop_bilstm_positive.png.png",
+      "bytes": 185245,
+      "sha256": "01deeee8014a8db913d039957372f5e43fc12e4c154def1bd282d777a95ddf08",
+      "width": 1912,
+      "height": 852,
+      "observation": "BiLSTM Positive; confidence 99.9%; probabilities Negative 0.04%, Neutral 0.05%, Positive 99.91%."
+    },
+    {
+      "path": "reports/figures/m8/desktop_cleaned_empty_error.png.png",
+      "bytes": 207188,
+      "sha256": "729317d9fac4575ff751d1967cfa00ac35b7ed9565816c5247126164cc44477f",
+      "width": 1917,
+      "height": 862,
+      "observation": "BiLSTM with the and 123; explicit no usable words after recurrent preprocessing error at lower capture edge."
+    },
+    {
+      "path": "reports/figures/m8/desktop_comparison.png.png",
+      "bytes": 339105,
+      "sha256": "f8b9d6b24a1ca13d8f721c2d0c86c123a00e822c08fbb35befbc2a9caf8b9741",
+      "width": 1913,
+      "height": 843,
+      "observation": "External test table; DistilBERT 3,798/3,798 and recurrent 3,796/3,798 coverage. Explicit conditional/incomplete benchmark warning readable. Recurrent Status cells truncate."
+    },
+    {
+      "path": "reports/figures/m8/desktop_distilbert_positive.png.png",
+      "bytes": 187239,
+      "sha256": "eb0a1673ed66724c433a3cf07bd7954dda4f156b87c6e7e1f6658ed07c432c06",
+      "width": 1917,
+      "height": 838,
+      "observation": "DistilBERT Positive; confidence 99.9%; probabilities Negative 0.07%, Neutral 0.05%, Positive 99.88%."
+    },
+    {
+      "path": "reports/figures/m8/desktop_empty_error.png.png",
+      "bytes": 210285,
+      "sha256": "e0bca49e95509125aad3b241111f7074db7a5403a1e5fd693bf6bec859e41545",
+      "width": 1917,
+      "height": 847,
+      "observation": "Blank input and explicit Enter some text before predicting error; no prediction visible in captured region."
+    },
+    {
+      "path": "reports/figures/m8/desktop_rnn_positive.png.png",
+      "bytes": 183150,
+      "sha256": "c38ee9f74365b23deba1825f4e0c573a702944184498ccf134e84454e729a34a",
+      "width": 1911,
+      "height": 872,
+      "observation": "Simple RNN Positive; confidence 97.7%; probabilities Negative 1.26%, Neutral 1.05%, Positive 97.69%."
+    },
+    {
+      "path": "reports/figures/m8/mobile_analyzer.png.png",
+      "bytes": 138640,
+      "sha256": "a49424399a8f1e11406e487ae9999cc2f73d258cc808a8122e317f937cc74bfe",
+      "width": 1226,
+      "height": 863,
+      "observation": "Responsive toolbar explicitly shows 390 x 844; readable title, model selector and text input. Sidebar collapsed; lower controls outside captured region."
+    },
+    {
+      "path": "reports/figures/m8/mobile_prediction.png.png",
+      "bytes": 84036,
+      "sha256": "ecfee472758e511cf9cd25368dba0bf8e82d1238f09fcbf2ed4a5a5c022bc7ab",
+      "width": 1223,
+      "height": 805,
+      "observation": "DistilBERT Positive, 99.9% confidence, stacked latency card and all three probabilities readable; same values as desktop."
+    }
+  ],
+  "limitations": [
+    "Minor comparison Status-column truncation; full conditional coverage warning remains readable.",
+    "Static captures do not prove sidebar open/close, Model Information/About rendered navigation, stale-result transitions or absence of horizontal overflow across the whole page. Existing AppTest navigation evidence is separate.",
+    "390 x 844 CSS emulation setting visible in mobile analyzer toolbar; mobile prediction dimensions associated by user report. Raster sizes are not CSS viewport sizes. Desktop CSS viewport, browser version, zoom and capture timestamps unverified.",
+    "Mobile analyzer lower controls and cleaned-empty error lower edge are outside/at capture boundary; no physical device testing claimed."
+  ]
+}

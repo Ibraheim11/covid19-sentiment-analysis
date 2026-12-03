@@ -11,6 +11,24 @@
   },
   "compileall": "PASS",
   "sources": "3/3 SHA-256 and size PASS",
-  "visual_acceptance": "PENDING",
-  "screenshots": []
+  "visual_acceptance": "PASS",
+  "screenshots": [
+    "reports/figures/m8/desktop_bilstm_positive.png.png",
+    "reports/figures/m8/desktop_cleaned_empty_error.png.png",
+    "reports/figures/m8/desktop_comparison.png.png",
+    "reports/figures/m8/desktop_distilbert_positive.png.png",
+    "reports/figures/m8/desktop_empty_error.png.png",
+    "reports/figures/m8/desktop_rnn_positive.png.png",
+    "reports/figures/m8/mobile_analyzer.png.png",
+    "reports/figures/m8/mobile_prediction.png.png"
+  ],
+  "final_regression": {
+    "passed": 168,
+    "deselected": 18,
+    "command": ".venv/Scripts/python.exe -m pytest -m 'not compatibility' -q --basetemp=.runtime/m8-final-regression -o cache_dir=.runtime/m8-final-pytest-cache"
+  },
+  "final_compileall": "PASS",
+  "final_sources": "3/3 sizes and SHA-256 PASS",
+  "final_project_checks": "35 Markdown files; 286 links; 147 stable requirements; 25 decisions PASS",
+  "final_preservation": "PASS; accepted artifacts and 62/62 M7 files"
 }

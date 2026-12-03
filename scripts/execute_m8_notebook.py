@@ -19,7 +19,7 @@ The application uses one serialized spawned CPU worker for the selected model. F
 
 The validation-selected default remains DistilBERT. Confidence is an uncalibrated model estimate. Empty/oversized/invalid input and recurrent cleaned-empty inputs receive explicit errors. Memory admission requires calibrated peak RSS × 1.25 + 256 MiB available before spawn. Calibration belongs to this pinned host/runtime and must be repeated explicitly on a different deployment environment.
 
-This section loads genuine synthetic-input runtime and Streamlit AppTest evidence, without rerunning evaluation or calibration. Earlier milestone statements about future deployment are historical. **Visual desktop/mobile acceptance and screenshots remain pending**: AppTest does not render browser pixels. No screenshot is fabricated. See the M8 report for manual capture steps. Docker remains deferred.''',id='m8-01'))
+This section loads genuine synthetic-input runtime and Streamlit AppTest evidence, without rerunning evaluation or calibration. Earlier milestone statements about future deployment are historical. Eight genuine user-supplied desktop/mobile captures have been visually reviewed. The visual manifest records original hashes and bounded observations. Minor comparison Status-column truncation remains; the complete coverage warning is readable. Static captures do not establish sidebar interactions, all navigation pages, browser version/zoom or whole-page overflow. Mobile analyzer toolbar shows 390 ? 844 emulation; no physical-device acceptance is claimed. Docker remains deferred.''',id='m8-01'))
     book.cells.append(nbformat.v4.new_code_cell('''import json
 from pathlib import Path
 m8_root = Path.cwd()
@@ -34,8 +34,18 @@ for result in m8_runtime['public_synthetic_predictions']:
     print(result['model_id'], result['intended_tone'], result['predicted_class'], round(result['confidence'], 6))
 print('Real-model Streamlit AppTest:', m8_ui['status'], 'HTTP health:', m8_ui['health_status'])
 print('M7 evidence files preserved:', m8_preservation['m7_files'])
-print('Visual acceptance: PENDING; screenshots not yet supplied.')
-print('M8 overall: WARN. No training or held-out reevaluation executed.')''',id='m8-02'))
+from hashlib import sha256
+from IPython.display import Image, display
+m8_visual = json.loads((m8_base / 'visual_acceptance.json').read_text())
+assert m8_visual['status'] == 'PASS' and len(m8_visual['screenshots']) == 8
+for capture in m8_visual['screenshots']:
+    capture_path = m8_root / capture['path']
+    assert sha256(capture_path.read_bytes()).hexdigest() == capture['sha256']
+    print(capture['path'], capture['observation'])
+    display(Image(filename=str(capture_path), width=min(capture['width'], 960)))
+for limitation in m8_visual['limitations']: print('Limitation:', limitation)
+print('Visual cases: PASS (8/8). M8 overall: WARN for bounded limitations.')
+print('No training or held-out reevaluation executed.')''',id='m8-02'))
     kernel_root=ROOT/'.runtime/kernels';kernel=kernel_root/'covid19-m8';kernel.mkdir(parents=True,exist_ok=True)
     (kernel/'kernel.json').write_text(json.dumps(dict(argv=[sys.executable,'-m','ipykernel_launcher','-f','{connection_file}'],display_name='Project Python',language='python')))
     manager=KernelManager(kernel_name='covid19-m8',kernel_spec_manager=KernelSpecManager(kernel_dirs=[str(kernel_root)]))

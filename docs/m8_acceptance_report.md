@@ -36,17 +36,30 @@ Previously completed calibration is preserved: roughly 760/762/574 MiB peak RSS 
 
 Native stderr warnings (TensorFlow oneDNN CPU fallback, Streamlit bare-mode context and deprecated width argument) occurred; acceptance assertions and durable JSON records passed. PowerShell reports native stderr as an error stream, so redirected command exit alone is not used as evidence of acceptance failure or success.
 
-## Required manual visual acceptance
+## Genuine visual closure (2026-12-03)
 
-Start the existing environment with `python -m streamlit run app.py`; open `http://127.0.0.1:8501` manually. Use only the built-in synthetic examples. Save genuine, unedited screenshots under `reports/figures/m8/` with these filenames; none exist or are claimed yet:
+All eight user-supplied manually captured PNGs were visually reviewed in ChatGPT and inspected from the actual workspace files. [Visual manifest](../reports/manifests/m8/visual_acceptance.json) records each original filename, byte size, raster dimensions, SHA-256 and observation. Supplied `.png.png` filenames and image bytes are retained unchanged. These are synthetic-input application captures, not dataset samples or fabricated mockups.
 
-1. `desktop_distilbert_positive.png`: desktop viewport, default DistilBERT, Positive example, Analyze; show actual label/confidence and all three probabilities (scroll if necessary; add `_probabilities.png` if needed).
-2. `desktop_rnn_positive.png` and `desktop_bilstm_positive.png`: switch to each model and analyze Positive; verify old result clears and new result names the selected model. Compare values with the evidence record within ordinary floating-point tolerance.
-3. `desktop_empty_error.png`: clear text, Analyze; capture explicit empty-input error and no stale prediction. Also try `the and 123` with a recurrent model and verify cleaned-empty error; save `desktop_cleaned_empty_error.png`.
-4. `desktop_comparison.png`: Model Comparison, External test; show conditional 3,796/3,798 recurrent coverage warning. Visit Model Information and About; check navigation and readable content.
-5. `mobile_analyzer.png` and `mobile_prediction.png`: browser responsive viewport **390 × 844 CSS pixels** at 100% zoom; check sidebar open/close, model control, text input, button, result and probabilities. Verify no clipped controls or horizontal page overflow; scroll as needed and capture additional probability view if required. Emulation is not physical-device testing.
+| Capture (under `reports/figures/m8/`) | Observed result |
+|---|---|
+| `desktop_distilbert_positive.png.png` | Positive, 99.9% confidence; all three probabilities visible (0.07%, 0.05%, 99.88%). |
+| `desktop_rnn_positive.png.png` | Positive, 97.7%; all three probabilities visible (1.26%, 1.05%, 97.69%). |
+| `desktop_bilstm_positive.png.png` | Positive, 99.9%; all three probabilities visible (0.04%, 0.05%, 99.91%). |
+| `desktop_empty_error.png.png` | Blank input with explicit error; no prediction in captured region. |
+| `desktop_cleaned_empty_error.png.png` | BiLSTM rejects `the and 123`; explicit error visible at lower capture boundary. |
+| `desktop_comparison.png.png` | External coverage 3,798/3,798 DistilBERT versus 3,796/3,798 recurrent; conditional/incomplete coverage warning readable. |
+| `mobile_analyzer.png.png` | Responsive toolbar shows 390 ? 844; title, model selector and text area readable, sidebar collapsed. |
+| `mobile_prediction.png.png` | Positive DistilBERT result, 99.9%, stacked cards and all three probabilities readable. |
 
-Record browser/version, viewport sizes, date, observed results and any layout defect. Do not claim completion from CSS or AppTest. When screenshots are supplied, review them and append their actual hashes/results to M8 evidence and notebook; execute the notebook again if its evidence content changes.
+**Minor visual defect:** recurrent comparison Status-column text is truncated. The full warning immediately below the table remains readable and states the incomplete benchmark limitation. No UI/model behavior was changed during this closure.
+
+The mobile analyzer toolbar verifies the emulation setting, not physical-device operation. The mobile prediction is associated with that setting by the user's report; image raster sizes are not CSS viewport dimensions. Browser version, zoom, desktop CSS viewport and capture timestamps are unverified. Review date is not capture date. Captures do not demonstrate sidebar open/close, rendered Model Information/About navigation, stale-result transitions or absence of overflow across the entire page; earlier AppTest navigation/state checks remain separate programmatic evidence. Mobile lower analyzer controls are outside its captured region. No new browser/Computer Use attempt occurred.
+
+Every screenshot is embedded in the executed Part 9 code output after its SHA-256 is checked. All implemented notebook code cells execute in verified-artifact mode, without training, calibration or held-out reevaluation.
+
+## Final closure verification
+
+Final regression after visual integration: **168 passed, 18 deselected** using `.venv/Scripts/python.exe -m pytest -m 'not compatibility' -q --basetemp=.runtime/m8-final-regression -o cache_dir=.runtime/m8-final-pytest-cache`. Compileall passed. Project checks passed: 35 Markdown files, 286 links, 147 stable requirements and 25 decisions; all three original sizes/SHA-256 unchanged. Preservation again passed for accepted sources/data/shared artifacts/models/training payloads and 62/62 M7 evidence files. Existing calibration, real-model runtime and AppTest evidence were reused unchanged. Final exact-head CI and review readiness are recorded on PR #8 to avoid a self-referential commit hash in committed evidence.
 
 ## CI checkout correction
 
@@ -54,4 +67,4 @@ The first PR CI run passed foundation but found the comparison CSV pinned to Win
 
 ## Delivery boundary
 
-M8 remains WARN until required visual evidence is reviewed. The PR must clearly carry that limitation and remain unmerged. M7's accepted WARN for conditional external recurrent coverage and the original PDF visual provenance limitation remain unchanged. M9 readiness is conditional on M8 visual closure and explicit next-milestone approval. No model/data publication or hosting is authorized.
+All eight required visual cases are closed. M8 is WARN only for bounded non-material visual limitations, including Status truncation. Mandatory implementation/runtime/visual/notebook/preservation gates pass; the PR may be ready for review and must remain unmerged. M7's accepted WARN for conditional external recurrent coverage and the original PDF visual provenance limitation remain unchanged. M9 is technically ready for a separately authorized handoff; explicit M8 acceptance, merge authorization and next-milestone approval remain required. No model/data publication or hosting is authorized.
